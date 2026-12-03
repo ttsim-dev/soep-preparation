@@ -676,7 +676,6 @@ def _in_education(
 ) -> pd.Series:
     in_education = [
         "Auszubildende (1984-1999)",
-        "Auszubildende, keine weitere Angaben",
         "Auszubildende, gewerblich-technisch (ab 2000)",
         "Auszubildende, kaufmännisch (ab 2000)",
         "NE: in Ausbildung, inkl. Weiterbildung, Berufsausbildung, Lehre",
