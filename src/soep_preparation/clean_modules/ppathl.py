@@ -195,6 +195,10 @@ _COUNTRY_OF_BIRTH_EN = {
     "Vereinigtes Königreich": "United Kingdom",
     "Vietnam": "Vietnam",
     "Weißrussland": "Belarus",
+    # V42 labels
+    "Belarus": "Belarus",
+    "São Tomé und Príncipe": "Sao Tome and Principe",
+    "Westsahara": "Western Sahara",
     "Zentralafrikanische Republik": "Central African Republic",
     "Zypern": "Cyprus",
     "Ägypten": "Egypt",
@@ -211,6 +215,8 @@ _IMMIGRATION_HISTORY_EN = {
     "Eingewanderte Person": "With immigration history",
     "Nachkommen eingewandeter Person": "Descendants of immigrants",
     "Nachkommen eingewanderter Person": "Descendants of immigrants",
+    # V42 ships this label with a trailing space.
+    "Nachkommen eingewandeter Person ": "Descendants of immigrants",
     "Nachkommen mit einseitiger Einwanderungsgeschichte": (
         "One-sided immigration history"
     ),

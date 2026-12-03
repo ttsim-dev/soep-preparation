@@ -256,6 +256,7 @@ _FIRST_NATIONALITY_EN = {
     "Venezuela": "Venezuela",
     "Vietnam": "Vietnam",
     "Weissruland": "Belarus",
+    "Belarus": "Belarus",  # V42 label
     "Äthiopien": "Ethiopia",
 }
 

@@ -50,4 +50,31 @@ to_english = {
     "IAB-SOEP 2022 Aufstockung": "IAB-SOEP 2022 Refreshment",
     "IAB-SOEP 2023 Aufstockung": "IAB-SOEP 2023 Refreshment",
     "IAB-SOEP 2024 Aufstockung": "IAB-SOEP 2024 Refreshment",
+    # V42 relabels the samples in `hpathl` ("Aufstockung" becomes "Auffrischung", and
+    # the 2024 refreshments and skilled-worker top-ups are spelled out).
+    "1998 Auffrischung": "1998 Refreshment",
+    "2000 Auffrischung": "2000 Refreshment",
+    "2006 Auffrischung": "2006 Refreshment",
+    "2011 Auffrischung": "2011 Refreshment",
+    "2012 Auffrischung": "2012 Refreshment",
+    "2017 Auffrischung (PIAAC-L)": "2017 Refreshment (PIAAC-L)",
+    "2022 Auffrischung": "2022 Refreshment",
+    "2024 Auffrischung (ohne EU-Ausländer)": (
+        "2024 Refreshment (excluding EU foreigners)"
+    ),
+    "IAB-SOEP 2020 Migration - Fachkräfteeinwanderung": (
+        "IAB-SOEP 2020 Migration - skilled-worker immigration"
+    ),
+    "IAB-SOEP 2022 Migration - Aufstockung von Fachkräfteeinwanderung": (
+        "IAB-SOEP 2022 Migration - skilled-worker immigration top-up"
+    ),
+    "IAB-SOEP 2023 Migration - Aufstockung von Fachkräfteeinwanderung": (
+        "IAB-SOEP 2023 Migration - skilled-worker immigration top-up"
+    ),
+    "IAB-SOEP 2024 Migration - Aufstockung von Fachkräfteeinwanderung": (
+        "IAB-SOEP 2024 Migration - skilled-worker immigration top-up"
+    ),
+    "IAB-SOEP 2024 Auffrischung (EU-Ausländer)": (
+        "IAB-SOEP 2024 Refreshment (EU foreigners)"
+    ),
 }

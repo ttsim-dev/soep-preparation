@@ -54,6 +54,10 @@ _INTERVIEW_RESULT_TWO_DIGITS_EN = {
     "Kein Fragebogen": "No questionnaire",
     "Nicht auswertbar": "Not analysable",
     "Endgültig .nicht verwertbar": "Permanently not usable",
+    (
+        "Endgültig .nicht verwertbar "
+        "(Interview endg. nicht durchführbar, geistig nicht i.d.L.)"
+    ): ("Permanently not usable (interview permanently impossible, mentally unable)"),
     "Sonstige unklare Fälle": "Other unclear cases",
     "Sonstige": "Other",
     "HHwechsel": "Household change",
