@@ -39,6 +39,9 @@ _INTERVIEW_RESULT_TWO_DIGITS_EN = {
     ),
     "Intv.HH-L.Vj.bl.off.": "Interview HH list previous year stayed open",
     "Intv.HH-L.Vj.geschl.": "Interview HH list previous year closed",
+    # New in V42
+    "Intv.HH-L.Vj.bearb.": "Interview HH list previous year processed",
+    "Intv.Pers-L.Vj.bear.": "Interview person list previous year processed",
     "Derzeit nicht bereit": "Currently not willing to participate",
     "Keine Zeit-Lust": "No time / not interested",
     "Derzeit nicht durchführbar": "Currently not feasible",
