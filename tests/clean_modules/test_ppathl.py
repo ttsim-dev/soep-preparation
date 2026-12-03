@@ -4,6 +4,7 @@ import pandas as pd
 
 from soep_preparation.clean_modules.ppathl import (
     clean_immigration_history,
+    clean_immigration_history_info,
     clean_year_of_death,
 )
 
@@ -27,28 +28,36 @@ def test_clean_year_of_death_marks_unknown_years_missing() -> None:
 
 
 def test_clean_immigration_history_translates_labels() -> None:
-    """`mighist` and `mighist_info` labels become English; missing codes become NA."""
-    history, info = clean_immigration_history(
-        mighist=pd.Series(
+    """`mighist` labels become English; missing codes become NA."""
+    out = clean_immigration_history(
+        pd.Series(
             [
                 "[1] Ohne Einwanderungsgeschichte",
                 "[3] Nachkommen eingewandeter Person ",
                 "[-1] keine Angabe",
             ],
             dtype="object",
-        ),
-        mighist_info=pd.Series(
-            [
-                "[1] Keine (Gross-)Elterninformation",
-                "[2] Mind. 1 (Gross-)Elterninformation verfuegbar",
-                "[2] Mind. 1 (Gross-)Elterninformation verfuegbar",
-            ],
-            dtype="object",
-        ),
+        )
     )
-    assert history.iloc[:2].tolist() == [
+    assert out.iloc[:2].tolist() == [
         "Without immigration history",
         "Descendants of immigrants",
     ]
-    assert pd.isna(history.iloc[2])
-    assert info.iloc[0] == "No (grand-)parental information"
+    assert pd.isna(out.iloc[2])
+
+
+def test_clean_immigration_history_info_translates_labels() -> None:
+    """`mighist_info` labels become English."""
+    out = clean_immigration_history_info(
+        pd.Series(
+            [
+                "[1] Keine (Gross-)Elterninformation",
+                "[2] Mind. 1 (Gross-)Elterninformation verfuegbar",
+            ],
+            dtype="object",
+        )
+    )
+    assert out.tolist() == [
+        "No (grand-)parental information",
+        "At least one (grand-)parental information available",
+    ]
