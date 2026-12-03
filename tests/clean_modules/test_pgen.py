@@ -58,7 +58,7 @@ def test_first_nationality_fails_on_untranslated_iso3n_label() -> None:
 
 
 def test_self_employed_occupations_match_capitalised_labels() -> None:
-    """Self-employment labels are capitalised; V42 also has the typo "Selbssttändige"."""
+    """Self-employment labels are capitalised; V42 has the typo "Selbssttändige"."""
     occupation = pd.Series(
         [
             "Freiberuflich Tätige mit Hochschulabschluss",

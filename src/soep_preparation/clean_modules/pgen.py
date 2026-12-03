@@ -699,7 +699,9 @@ def _self_employed_occupations(
     occupation_names = list(occupation.dropna().unique())
     # Case-insensitive: the labels read "Freiberuflich Tätige ...", "Selbstständige
     # ...", and V42 contains the SOEP typo "Selbssttändige".
-    occupations_of_interest = re.compile(r"freiberuf|selb[st]*(ä|ae)nd", re.IGNORECASE)
+    occupations_of_interest = re.compile(
+        r"freiberuf|selb[st]*(ä|ae)ndig", re.IGNORECASE
+    )
     return [
         name
         for name in occupation_names
