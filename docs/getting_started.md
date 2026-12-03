@@ -8,7 +8,7 @@ it. It manages the environment and tasks.
 ## Add the raw data
 
 The SOEP data is access-restricted and is **not** shipped with this project. Inside
-`soep_preparation/data`, fill the version folder (e.g. `V41`) with the raw `.dta` files
+`soep_preparation/data`, fill the version folder (e.g. `V42`) with the raw `.dta` files
 downloaded from the SOEP. The project is currently set up for SOEP-Core **version 41**.
 
 ## Build

@@ -30,7 +30,7 @@ reconcile the inputs' grain and reference period explicitly when they differ.
 
 ## Add a new module
 
-1. Place the raw `.dta` file in the data directory (e.g. `soep_preparation/data/V41`).
+1. Place the raw `.dta` file in the data directory (e.g. `soep_preparation/data/V42`).
 
 1. Create `clean_modules/<module>.py` exposing
    `clean(raw_data: pd.DataFrame) -> pd.DataFrame`:

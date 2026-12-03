@@ -14,7 +14,7 @@ a final dataset.
 ## Quickstart
 
 Install [pixi](https://prefix.dev/docs/pixi/overview#installation). Place the raw SOEP
-`.dta` files in `soep_preparation/data/V41` (the project targets SOEP-Core version 41),
+`.dta` files in `soep_preparation/data/V42` (the project targets SOEP-Core version 42),
 then:
 
 ```console

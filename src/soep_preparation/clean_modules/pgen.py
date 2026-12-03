@@ -260,6 +260,271 @@ _FIRST_NATIONALITY_EN = {
 }
 
 
+# German labels of the ISO-3166 numeric nationality (SOEP `pgnationiso3n`, after
+# stripping the `[code]` prefix) to English. SOEP v42 provides `pgnation` only up to
+# 2020; from 2021 on the nationality is published in this coding only. English labels
+# follow the SOEP codebook, aligned with `_FIRST_NATIONALITY_EN` where both name the
+# same country.
+_FIRST_NATIONALITY_ISO3N_EN = {
+    "Afghanistan": "Afghanistan",
+    "Albanien": "Albania",
+    "Algerien": "Algeria",
+    "Amerikanisch-Samoa": "American Samoa",
+    "Amerikanische Jungferninseln": "US Virgin Islands",
+    "Andorra": "Andorra",
+    "Angola": "Angola",
+    "Anguilla": "Anguilla",
+    "Antarktis": "Antarctica",
+    "Antigua und Barbuda": "Antigua and Barbuda",
+    "Argentinien": "Argentina",
+    "Armenien": "Armenia",
+    "Aruba": "Aruba",
+    "Aserbaidschan": "Azerbaijan",
+    "Australien": "Australia",
+    "Bahamas": "Bahamas",
+    "Bahrain": "Bahrain",
+    "Bangladesch": "Bangladesh",
+    "Barbados": "Barbados",
+    "Belarus": "Belarus",
+    "Belgien": "Belgium",
+    "Belize": "Belize",
+    "Benin": "Benin",
+    "Bermuda": "Bermuda",
+    "Bhutan": "Bhutan",
+    "Bolivien": "Bolivia",
+    "Bonaire, Saba, St. Eustatius": "Bonaire, Saba, St. Eustatius",
+    "Bosnien und Herzegowina": "Bosnia and Herzegovina",
+    "Botsuana": "Botswana",
+    "Bouvetinsel": "Bouvet Island",
+    "Brasilien": "Brazil",
+    "Britische Jungferninseln": "British Virgin Islands",
+    "Britisches Territorium im Indischen Ozean": "British Indian Ocean Territory",
+    "Brunei Darussalam": "Brunei Darussalam",
+    "Bulgarien": "Bulgaria",
+    "Burkina Faso": "Burkina Faso",
+    "Burundi": "Burundi",
+    "Cabo Verde": "Cape Verde",
+    "Chile": "Chile",
+    "China": "China",
+    "Cookinseln": "Cook Islands",
+    "Costa Rica": "Costa Rica",
+    "Curaçao": "Curacao",
+    "Côte d’Ivoire": "Cote d'Ivoire",
+    "Deutschland": "Germany",
+    "Dominica": "Dominica",
+    "Dominikanische Republik": "Dominican Republic",
+    "Dschibuti": "Djibouti",
+    "Dänemark": "Denmark",
+    "Ecuador": "Ecuador",
+    "El Salvador": "El Salvador",
+    "Eritrea": "Eritrea",
+    "Estland": "Estonia",
+    "Eswatini": "Eswatini",
+    "Falklandinseln": "Falkland Islands",
+    "Fidschi": "Fiji",
+    "Finnland": "Finland",
+    "Frankreich": "France",
+    "Französisch-Guayana": "French Guiana",
+    "Französisch-Polynesien": "French Polynesia",
+    "Französische Süd- und Antarktisgebiete": "French Southern and Antarctic Lands",
+    "Färöer": "Faroe Islands",
+    "Gabun": "Gabon",
+    "Gambia": "Gambia",
+    "Georgien": "Georgia",
+    "Ghana": "Ghana",
+    "Gibraltar": "Gibraltar",
+    "Grenada": "Grenada",
+    "Griechenland": "Greece",
+    "Grönland": "Greenland",
+    "Guadeloupe": "Guadeloupe",
+    "Guam": "Guam",
+    "Guatemala": "Guatemala",
+    "Guernsey": "Guernsey",
+    "Guinea": "Guinea",
+    "Guinea-Bissau": "Guinea-Bissau",
+    "Guyana": "Guyana",
+    "Haiti": "Haiti",
+    "Heard und McDonaldinseln": "Heard Island and McDonald Islands",
+    "Honduras": "Honduras",
+    "Hongkong": "Hong Kong",
+    "Indien": "India",
+    "Indonesien": "Indonesia",
+    "Insel Man": "Isle of Man",
+    "Irak": "Iraq",
+    "Iran": "Iran",
+    "Irland": "Ireland",
+    "Island": "Iceland",
+    "Israel": "Israel",
+    "Italien": "Italy",
+    "Jamaika": "Jamaica",
+    "Japan": "Japan",
+    "Jemen": "Yemen",
+    "Jersey": "Jersey",
+    "Jordanien": "Jordan",
+    "Kaimaninseln": "Cayman Islands",
+    "Kambodscha": "Cambodia",
+    "Kamerun": "Cameroon",
+    "Kanada": "Canada",
+    "Kasachstan": "Kazakhstan",
+    "Katar": "Qatar",
+    "Kenia": "Kenya",
+    "Kirgisistan": "Kyrgyzstan",
+    "Kiribati": "Kiribati",
+    "Kleinere Amerikanische Überseeinseln": "United States Minor Outlying Islands",
+    "Kokosinseln": "Cocos Islands",
+    "Kolumbien": "Colombia",
+    "Komoren": "Comoros",
+    "Kongo": "Congo",
+    "Kongo, Demokratische Republik": "Congo, Democratic Republic",
+    "Korea, Demokratische Volksrepublik": "North Korea",
+    "Korea, Republik": "South Korea",
+    "Kosovo": "Kosovo",
+    "Kroatien": "Croatia",
+    "Kuba": "Cuba",
+    "Kuwait": "Kuwait",
+    "Laos": "Laos",
+    "Lesotho": "Lesotho",
+    "Lettland": "Latvia",
+    "Libanon": "Lebanon",
+    "Liberia": "Liberia",
+    "Libyen": "Libya",
+    "Liechtenstein": "Liechtenstein",
+    "Litauen": "Lithuania",
+    "Luxemburg": "Luxembourg",
+    "Macau": "Macau",
+    "Madagaskar": "Madagascar",
+    "Malawi": "Malawi",
+    "Malaysia": "Malaysia",
+    "Malediven": "Maldives",
+    "Mali": "Mali",
+    "Malta": "Malta",
+    "Marokko": "Morocco",
+    "Marshallinseln": "Marshall Islands",
+    "Martinique": "Martinique",
+    "Mauretanien": "Mauritania",
+    "Mauritius": "Mauritius",
+    "Mayotte": "Mayotte",
+    "Mexiko": "Mexico",
+    "Mikronesien": "Micronesia",
+    "Moldau": "Moldova",
+    "Monaco": "Monaco",
+    "Mongolei": "Mongolia",
+    "Montenegro": "Montenegro",
+    "Montserrat": "Montserrat",
+    "Mosambik": "Mozambique",
+    "Myanmar": "Myanmar",
+    "Namibia": "Namibia",
+    "Nauru": "Nauru",
+    "Nepal": "Nepal",
+    "Neukaledonien": "New Caledonia",
+    "Neuseeland": "New Zealand",
+    "Nicaragua": "Nicaragua",
+    "Nicht in Länderliste geführtes Gebiet": "Area not listed in the country list",
+    "Niederlande": "Netherlands",
+    "Niger": "Niger",
+    "Nigeria": "Nigeria",
+    "Niue": "Niue",
+    "Nordmazedonien": "North Macedonia",
+    "Norfolkinsel": "Norfolk Island",
+    "Norwegen": "Norway",
+    "Nördliche Marianen": "Northern Mariana Islands",
+    "Oman": "Oman",
+    "Pakistan": "Pakistan",
+    "Palau": "Palau",
+    "Palästina": "Palestine",
+    "Panama": "Panama",
+    "Papua-Neuguinea": "Papua New Guinea",
+    "Paraguay": "Paraguay",
+    "Peru": "Peru",
+    "Philippinen": "Philippines",
+    "Pitcairninseln": "Pitcairn Islands",
+    "Polen": "Poland",
+    "Portugal": "Portugal",
+    "Puerto Rico": "Puerto Rico",
+    "Ruanda": "Rwanda",
+    "Rumänien": "Romania",
+    "Russische Föderation": "Russia",
+    "Réunion": "Reunion",
+    "Salomonen": "Solomon Islands",
+    "Sambia": "Zambia",
+    "Samoa": "Samoa",
+    "San Marino": "San Marino",
+    "Saudi-Arabien": "Saudi Arabia",
+    "Schweden": "Sweden",
+    "Schweiz": "Switzerland",
+    "Senegal": "Senegal",
+    "Serbien": "Serbia",
+    "Seychellen": "Seychelles",
+    "Sierra Leone": "Sierra Leone",
+    "Simbabwe": "Zimbabwe",
+    "Singapur": "Singapore",
+    "Slowakei": "Slovakia",
+    "Slowenien": "Slovenia",
+    "Somalia": "Somalia",
+    "Spanien": "Spain",
+    "Sri Lanka": "Sri Lanka",
+    "St. Barthélemy": "St. Barthelemy",
+    "St. Helena, Ascension und Tristan da Cunha": (
+        "St. Helena, Ascension and Tristan da Cunha"
+    ),
+    "St. Kitts und Nevis": "St. Kitts and Nevis",
+    "St. Lucia": "St. Lucia",
+    "St. Martin (französischer Teil)": "St. Martin (French part)",
+    "St. Martin (niederländischer Teil)": "St. Martin (Dutch part)",
+    "St. Pierre und Miquelon": "St. Pierre and Miquelon",
+    "St. Vincent und die Grenadinen": "St. Vincent and the Grenadines",
+    "staatenlos": "Stateless",
+    "Sudan": "Sudan",
+    "Suriname": "Suriname",
+    "Svalbard und Jan Mayen": "Svalbard and Jan Mayen",
+    "Syrien": "Syria",
+    "São Tomé und Príncipe": "Sao Tome and Principe",
+    "Südafrika": "South Africa",
+    "Südgeorgien und die südlichen Sandwichinseln": (
+        "South Georgia and the South Sandwich Islands"
+    ),
+    "Südsudan": "South Sudan",
+    "Tadschikistan": "Tajikistan",
+    "Taiwan": "Taiwan",
+    "Tansania": "Tanzania",
+    "Thailand": "Thailand",
+    "Timor-Leste": "Timor-Leste",
+    "Togo": "Togo",
+    "Tokelau": "Tokelau",
+    "Tonga": "Tonga",
+    "Trinidad und Tobago": "Trinidad and Tobago",
+    "Tschad": "Chad",
+    "Tschechien": "Czechia",
+    "Tunesien": "Tunisia",
+    "Turkmenistan": "Turkmenistan",
+    "Turks- und Caicosinseln": "Turks and Caicos Islands",
+    "Tuvalu": "Tuvalu",
+    "Türkei": "Turkey",
+    "Uganda": "Uganda",
+    "Ukraine": "Ukraine",
+    "Ungarn": "Hungary",
+    "Uruguay": "Uruguay",
+    "Usbekistan": "Uzbekistan",
+    "Vanuatu": "Vanuatu",
+    "Vatikanstadt": "Vatican City",
+    "Venezuela": "Venezuela",
+    "Vereinigte Arabische Emirate": "United Arab Emirates",
+    "Vereinigte Staaten": "United States",
+    "Vereinigtes Königreich": "United Kingdom",
+    "Vietnam": "Vietnam",
+    "Wallis und Futuna": "Wallis and Futuna",
+    "Weihnachtsinsel": "Christmas Island",
+    "Westsahara": "Western Sahara",
+    "Zentralafrikanische Republik": "Central African Republic",
+    "Zypern": "Cyprus",
+    "Ägypten": "Egypt",
+    "Äquatorialguinea": "Equatorial Guinea",
+    "Äthiopien": "Ethiopia",
+    "Åland": "Aland Islands",
+    "Österreich": "Austria",
+}
+
+
 def _education(
     casmin: pd.Series,
     isced: pd.Series,
@@ -319,6 +584,33 @@ def _fail_if_expected_categories_absent(
             "SOEP may have relabelled them; update the hardcoded list."
         )
         raise ValueError(msg)
+
+
+def _first_nationality(nation: pd.Series, nation_iso3n: pd.Series) -> pd.Series:
+    """Combine the ISO-3N nationality with the legacy SOEP nationality coding.
+
+    SOEP v42 provides `pgnation` (SOEP country list) only up to 2020; from 2021 on the
+    nationality is available only as `pgnationiso3n`. The ISO-3N value is used where
+    present and the legacy value fills the remaining gaps. The legacy coding has
+    multiple categories for ['Kurdistan', 'Malaysia', 'Montenegro'], which the
+    translation reduces into one category each.
+
+    Args:
+        nation: The raw `pgnation` Series.
+        nation_iso3n: The raw `pgnationiso3n` Series.
+
+    Returns:
+        The English first nationality as a categorical Series.
+    """
+    iso3n = translate_categories(
+        object_to_str_categorical(nation_iso3n), _FIRST_NATIONALITY_ISO3N_EN
+    ).astype("string[pyarrow]")
+    legacy = translate_categories(
+        object_to_str_categorical(nation), _FIRST_NATIONALITY_EN
+    ).astype("string[pyarrow]")
+    combined = iso3n.combine_first(legacy).astype("string[pyarrow]")
+    categories = pd.Series(sorted(combined.dropna().unique()), dtype="string[pyarrow]")
+    return combined.astype(pd.CategoricalDtype(categories=categories, ordered=False))
 
 
 def _in_education(
@@ -428,10 +720,8 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
 
     # individual current status
-    # there are multiple categories for ['Kurdistan', 'Malaysia', 'Montenegro']
-    # they have been reduced into one category each
-    out["first_nationality"] = translate_categories(
-        object_to_str_categorical(raw_data["pgnation"]), _FIRST_NATIONALITY_EN
+    out["first_nationality"] = _first_nationality(
+        nation=raw_data["pgnation"], nation_iso3n=raw_data["pgnationiso3n"]
     )
     out["german"] = create_dummy(
         series=out["first_nationality"], value_for_comparison="Germany"

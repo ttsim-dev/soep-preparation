@@ -204,6 +204,27 @@ _COUNTRY_OF_BIRTH_EN = {
 }
 
 
+# German labels of SOEP `mighist` (new in v42) to English. The source label of code 3
+# contains the typo "eingewandeter"; the corrected spelling is mapped as well.
+_IMMIGRATION_HISTORY_EN = {
+    "Ohne Einwanderungsgeschichte": "Without immigration history",
+    "Eingewanderte Person": "With immigration history",
+    "Nachkommen eingewandeter Person": "Descendants of immigrants",
+    "Nachkommen eingewanderter Person": "Descendants of immigrants",
+    "Nachkommen mit einseitiger Einwanderungsgeschichte": (
+        "One-sided immigration history"
+    ),
+}
+
+# German labels of SOEP `mighist_info` (new in v42) to English.
+_IMMIGRATION_HISTORY_INFO_EN = {
+    "Keine (Gross-)Elterninformation": "No (grand-)parental information",
+    "Mind. 1 (Gross-)Elterninformation verfuegbar": (
+        "At least one (grand-)parental information available"
+    ),
+}
+
+
 def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     """Create cleaned variables from the ppathl module.
 
@@ -232,6 +253,15 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["place_of_residence_1989"] = object_to_str_categorical(raw_data["loc1989"])
     out["migration_background"] = object_to_str_categorical(raw_data["migback"])
+    # New in SOEP v42: immigration history following the Microcensus definition
+    # (descendants of immigrants need both parents born abroad).
+    out["immigration_history"] = translate_categories(
+        object_to_str_categorical(raw_data["mighist"]), _IMMIGRATION_HISTORY_EN
+    )
+    out["immigration_history_info"] = translate_categories(
+        object_to_str_categorical(raw_data["mighist_info"]),
+        _IMMIGRATION_HISTORY_INFO_EN,
+    )
     out["birth_federal_state"] = object_to_str_categorical(raw_data["birthregion"])
 
     # individual current information

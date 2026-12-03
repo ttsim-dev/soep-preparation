@@ -521,6 +521,8 @@ _TIME_INVARIANT = (
     "education_isced_cat",
     "first_pension_receipt_year",
     "highest_education",
+    "immigration_history",
+    "immigration_history_info",
     "migration_background",
     "months_worked_last_job",
     "number_of_children",

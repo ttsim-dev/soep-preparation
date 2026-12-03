@@ -6942,6 +6942,114 @@ hours_worked_y:
     - 2022
     - 2023
     - 2024
+immigration_history:
+  dtype:
+    categorical:
+      categories:
+        - Descendants of immigrants
+        - One-sided immigration history
+        - With immigration history
+        - Without immigration history
+      categories_dtype: string
+      ordered: false
+  module: ppathl
+  reference: time_invariant
+  survey_years:
+    - 1984
+    - 1985
+    - 1986
+    - 1987
+    - 1988
+    - 1989
+    - 1990
+    - 1991
+    - 1992
+    - 1993
+    - 1994
+    - 1995
+    - 1996
+    - 1997
+    - 1998
+    - 1999
+    - 2000
+    - 2001
+    - 2002
+    - 2003
+    - 2004
+    - 2005
+    - 2006
+    - 2007
+    - 2008
+    - 2009
+    - 2010
+    - 2011
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+    - 2016
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
+immigration_history_info:
+  dtype:
+    categorical:
+      categories:
+        - At least one (grand-)parental information available
+        - No (grand-)parental information
+      categories_dtype: string
+      ordered: false
+  module: ppathl
+  reference: time_invariant
+  survey_years:
+    - 1984
+    - 1985
+    - 1986
+    - 1987
+    - 1988
+    - 1989
+    - 1990
+    - 1991
+    - 1992
+    - 1993
+    - 1994
+    - 1995
+    - 1996
+    - 1997
+    - 1998
+    - 1999
+    - 2000
+    - 2001
+    - 2002
+    - 2003
+    - 2004
+    - 2005
+    - 2006
+    - 2007
+    - 2008
+    - 2009
+    - 2010
+    - 2011
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+    - 2016
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
 importance_faith:
   dtype:
     categorical:
