@@ -37,7 +37,7 @@ importable and fails if it has drifted. Periods that start before 2005 are flagg
 early-date slice may omit nodes.
 """
 
-import datetime
+import datetime as dt
 import functools
 import json
 from dataclasses import dataclass
@@ -98,7 +98,7 @@ _BASE: Final[dict[str, str | None]] = {
     "sozialversicherung__kranken__beitrag__privat_versichert": None,
     "sozialversicherung__pflege__beitrag__hat_kinder": None,
     # Pension insurance (`sozialversicherung__rente__*`).
-    "sozialversicherung__rente__bezieht_rente": None,
+    "sozialversicherung__rente__bezieht_altersrente": None,
     "sozialversicherung__rente__entgeltpunkte": None,
     "sozialversicherung__rente__entgeltpunkte_ost": None,
     "sozialversicherung__rente__entgeltpunkte_west": None,
@@ -113,11 +113,7 @@ _BASE: Final[dict[str, str | None]] = {
     "sozialversicherung__rente__erwerbsminderung__voll_erwerbsgemindert": None,
     "sozialversicherung__rente__freiwillige_beitragsmonate": None,
     "sozialversicherung__rente__grundrente__bewertungszeiten_monate": None,
-    "sozialversicherung__rente__grundrente__bruttolohn_vorjahr_y": None,
-    "sozialversicherung__rente__grundrente__einnahmen_aus_kapitalvermögen_vorvorjahr_y": "income_from_interest_dividends_y_hh",  # noqa: E501
-    "sozialversicherung__rente__grundrente__einnahmen_aus_selbstständiger_arbeit_vorvorjahr_y": None,  # noqa: E501
-    "sozialversicherung__rente__grundrente__einnahmen_aus_vermietung_und_verpachtung_vorvorjahr_y": "income_from_rental_leasing_y_hh",  # noqa: E501
-    "sozialversicherung__rente__grundrente__gesamteinnahmen_aus_renten_vorjahr_m": None,
+    "sozialversicherung__rente__grundrente__einkommen_vorvorjahr_m_ehe": None,
     "sozialversicherung__rente__grundrente__grundrentenzeiten_monate": None,
     "sozialversicherung__rente__grundrente__mean_entgeltpunkte": None,
     "sozialversicherung__rente__jahr_renteneintritt": None,
@@ -241,8 +237,9 @@ GAP_NOTES: Final[MappingProxyType[str, str]] = MappingProxyType(
         "sozialversicherung__pflege__beitrag__hat_kinder": (
             "Derive from a number-of-children variable."
         ),
-        "sozialversicherung__rente__bezieht_rente": (
-            "Derive bool from a pension-receipt variable."
+        "sozialversicherung__rente__bezieht_altersrente": (
+            "Derive bool from an old-age-pension receipt variable. Receipt of an "
+            "Erwerbsminderungsrente or a survivor's pension must not set it."
         ),
         "sozialversicherung__rente__entgeltpunkte": (
             "Not in SOEP; needs FDZ-RV linkage (`rv_id`)."
@@ -289,6 +286,13 @@ GAP_NOTES: Final[MappingProxyType[str, str]] = MappingProxyType(
             "maintenance-received amount is constructed."
         ),
         "bürgergeld__bezug_im_vorjahr": "Derive from prior-year Bürgergeld receipt.",
+        "sozialversicherung__rente__grundrente__einkommen_vorvorjahr_m_ehe": (
+            "§ 97a SGB VI income (zvE plus tax-free pension share plus Abgeltungsteuer "
+            "capital income); SOEP has no zvE. Compute it with the GETTSIM target "
+            "`sozialversicherung__rente__grundrente__"
+            "einkommen_für_einkommensanrechnung_im_übernächsten_jahr_m_ehe` "
+            "in a run for the year before the previous one."
+        ),
         "kindergeld__betrag_m": (
             "Computed node (per child). SOEP `kindergeld_m_hh` is a household total, "
             "so it cannot supply the per-child amount without an allocation rule; "
@@ -322,9 +326,9 @@ _SCOPE_PATH: Final = Path(__file__).with_name("gettsim_input_scope.json")
 class MappingPeriod:
     """One policy-date period over which GETTSIM's in-scope qnames are constant."""
 
-    start_date: datetime.date
+    start_date: dt.date
     """First policy date in the period (inclusive)."""
-    end_date: datetime.date
+    end_date: dt.date
     """Last policy date in the period (inclusive)."""
     low_confidence: bool
     """`True` for periods starting before 2005, where GETTSIM's policy environment is
@@ -339,8 +343,8 @@ def _periods() -> tuple[MappingPeriod, ...]:
     raw = json.loads(_SCOPE_PATH.read_text(encoding="utf-8"))
     periods = tuple(
         MappingPeriod(
-            start_date=datetime.date.fromisoformat(entry["start_date"]),
-            end_date=datetime.date.fromisoformat(entry["end_date"]),
+            start_date=dt.date.fromisoformat(entry["start_date"]),
+            end_date=dt.date.fromisoformat(entry["end_date"]),
             low_confidence=entry["low_confidence"],
             in_scope=frozenset(entry["in_scope"]),
         )
@@ -354,7 +358,7 @@ def mapping_periods() -> tuple[MappingPeriod, ...]:
     return _periods()
 
 
-def period_for_date(policy_date: datetime.date | str) -> MappingPeriod:
+def period_for_date(policy_date: dt.date | str) -> MappingPeriod:
     """Return the mapping period containing `policy_date`.
 
     Args:
@@ -383,7 +387,7 @@ def period_for_date(policy_date: datetime.date | str) -> MappingPeriod:
 
 
 def get_soep_to_gettsim(
-    policy_date: datetime.date | str,
+    policy_date: dt.date | str,
 ) -> MappingProxyType[str, str | None]:
     """Return the SOEP-to-GETTSIM mapping in scope at `policy_date`.
 
@@ -409,7 +413,7 @@ def get_soep_to_gettsim(
     )
 
 
-def _coerce_policy_date(policy_date: datetime.date | str) -> datetime.date:
+def _coerce_policy_date(policy_date: dt.date | str) -> dt.date:
     """Coerce a policy date given as an ISO 8601 string to a `datetime.date`.
 
     Args:
@@ -422,5 +426,5 @@ def _coerce_policy_date(policy_date: datetime.date | str) -> datetime.date:
         ValueError: If `policy_date` is a string not in ISO 8601 date format.
     """
     if isinstance(policy_date, str):
-        return datetime.date.fromisoformat(policy_date)
+        return dt.date.fromisoformat(policy_date)
     return policy_date
