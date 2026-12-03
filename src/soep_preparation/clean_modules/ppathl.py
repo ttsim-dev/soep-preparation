@@ -225,6 +225,27 @@ _IMMIGRATION_HISTORY_INFO_EN = {
 }
 
 
+def clean_immigration_history(
+    mighist: pd.Series, mighist_info: pd.Series
+) -> tuple[pd.Series, pd.Series]:
+    """Translate the immigration history and its information quality to English.
+
+    Args:
+        mighist: The raw `mighist` Series.
+        mighist_info: The raw `mighist_info` Series.
+
+    Returns:
+        The English immigration history and its information-quality indicator.
+    """
+    history = translate_categories(
+        object_to_str_categorical(mighist), _IMMIGRATION_HISTORY_EN
+    )
+    info = translate_categories(
+        object_to_str_categorical(mighist_info), _IMMIGRATION_HISTORY_INFO_EN
+    )
+    return history, info
+
+
 def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     """Create cleaned variables from the ppathl module.
 
@@ -255,12 +276,10 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     out["migration_background"] = object_to_str_categorical(raw_data["migback"])
     # New in SOEP v42: immigration history following the Microcensus definition
     # (descendants of immigrants need both parents born abroad).
-    out["immigration_history"] = translate_categories(
-        object_to_str_categorical(raw_data["mighist"]), _IMMIGRATION_HISTORY_EN
-    )
-    out["immigration_history_info"] = translate_categories(
-        object_to_str_categorical(raw_data["mighist_info"]),
-        _IMMIGRATION_HISTORY_INFO_EN,
+    out["immigration_history"], out["immigration_history_info"] = (
+        clean_immigration_history(
+            mighist=raw_data["mighist"], mighist_info=raw_data["mighist_info"]
+        )
     )
     out["birth_federal_state"] = object_to_str_categorical(raw_data["birthregion"])
 
