@@ -28,6 +28,9 @@ _EMPLOYMENT_STATUS_EN = {
         "Werkstatt für behinderte Menschen (1998-2020)"
     ),
     "in Kurzarbeit (2021-2023)": "On short-time work (2021-2023)",
+    # V42 labels
+    "Unregelmäßig, geringfügig erwerbstätig": "Irregularly/marginally employed",
+    "In Kurzarbeit (2021-2023)": "On short-time work (2021-2023)",
 }
 
 # `NE` = nicht erwerbstätig (not employed); kept as the SOEP code prefix.
@@ -119,6 +122,38 @@ _REASON_EMPLOYMENT_ENDED_EN = {
     "Versetzung eigener Wunsch (1985-1998)": "Transfer at own request (1985-1998)",
     "Vorruhestandsregelung (1987-1998)": "Early-retirement scheme (1987-1998)",
     "in Rente, Pension gegangen (seit 1991)": (
+        "Retired / went into pension (since 1991)"
+    ),
+    # V42 labels ("seit" -> "ab", abbreviations spelled out, typos fixed). They map to
+    # the same English categories as the V41 labels above.
+    "Arbeitserlaubnis nicht verlängert (ab 2019)": (
+        "Work permit not renewed (since 2019)"
+    ),
+    "Arbeitsverhältnis befristet, Ausbildungsverhältnis beendet (ab 1999)": (
+        "Fixed-term employment / apprenticeship ended (since 1999)"
+    ),
+    "Aufgabe des eigenen Geschäfts": "Gave up own business",
+    "Betriebsstilllegung (1991-1998, ab 2001)": (
+        "Business closure (1991-1998, since 2001)"
+    ),
+    "Beurlaubung, Mutterschutz, Elternzeit (1991-1998, ab 2011)": (
+        "Leave of absence, maternity/parental leave (1991-1998, since 2011)"
+    ),
+    "Beurlaubung, freigestellt (1999-2010)": "Leave of absence, released (1999-2010)",
+    "Einvernehmliche Auflösung, Auflösungsvertrag (1985-1990, ab 1999)": (
+        "Mutual termination / termination agreement (1985-1990, since 1999)"
+    ),
+    "Sonstiges: inklusive Stilllegung, Rente/Pension, beurlaubt, freigestellt (1987-1990)": (  # noqa: E501
+        "Other incl. closure, pension, leave, release (1987-1990)"
+    ),
+    "Sonstiges: inklusive Vorruhestand, Stilllegung, Rente/Pension, beurlaubt, freigestellt (1985-1986)": (  # noqa: E501
+        "Other incl. early retirement, closure, pension, leave, release (1985-1986)"
+    ),
+    "Sonstiges: inklusive einvernehm. Auflösung/Auflösungsvertrag (1991-1998)": (
+        "Other incl. mutual termination/termination agreement (1991-1998)"
+    ),
+    "Versetzung auf eigenen Wunsch (1985-1998)": "Transfer at own request (1985-1998)",
+    "In Rente, Pension gegangen (ab 1991)": (
         "Retired / went into pension (since 1991)"
     ),
 }
