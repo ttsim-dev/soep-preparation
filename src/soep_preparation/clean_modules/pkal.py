@@ -120,7 +120,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["mutterschaftsgeld_received_pkal"] = object_to_bool_categorical(
         series=raw_data["kal2j01"],
-        renaming={"[2] Nein": False, "[1] genannt": True},
+        renaming={"[2] Nein": False, "[1] genannt": True, "[1] Ja": True},
         ordered=True,
     )
     out["mutterschaftsgeld_number_of_months"] = _mutterschaftsgeld_anzahl_monate(

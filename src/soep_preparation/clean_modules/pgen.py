@@ -34,7 +34,7 @@ _EMPLOYMENT_STATUS_EN = {
 _LABOR_FORCE_STATUS_EN = {
     "Erwerbstätig": "Employed",
     "Erwerbstätig, aber inaktiv in den letzten 7 Tagen (seit 2000)": (
-        "Employed but inactive in the last 7 days (since 2000)"
+        "Employed but inactive in the last 7 days (since 1999)"
     ),
     "NE: 65 Jahre und älter": "NE: 65 years and older",
     "NE: Altersteilzeit mit Arbeitszeit Null": (
@@ -59,6 +59,27 @@ _LABOR_FORCE_STATUS_EN = {
     "NE: derzeit in Ausbildung": "NE: currently in education/training",
     "NE: im Militär-/Zivildienst": "NE: in military/civilian service",
     "Nicht erwerbstätig (NE): keine weitere Angabe": (
+        "Not employed (NE): no further information"
+    ),
+    # V42 relabels ("seit" -> "ab"; code 12 now reads "ab 1999" instead of
+    # "seit 2000"). They map to the same English categories as before.
+    "Erwerbstätig, aber inaktiv in den letzten 7 Tagen (ab 1999)": (
+        "Employed but inactive in the last 7 days (since 1999)"
+    ),
+    "NE: Altersteilzeit mit Arbeitszeit null": (
+        "NE: partial retirement with zero working hours"
+    ),
+    "NE: Mutterschutz/Elternzeit (ab 1991)": (
+        "NE: maternity/parental leave (since 1991)"
+    ),
+    "NE: aber bezahlte Arbeit in den letzten 7 Tagen (ab 1999)": (
+        "NE: but paid work in the last 7 days (since 1999)"
+    ),
+    "NE: aber bezahlte Nebentätigkeit (ab 2017)": (
+        "NE: but paid secondary job (since 2017)"
+    ),
+    "NE: arbeitslos gemeldet": "NE: registered unemployed",
+    "Nicht erwerbstätig (NE): keine weiteren Angabe": (
         "Not employed (NE): no further information"
     ),
 }
