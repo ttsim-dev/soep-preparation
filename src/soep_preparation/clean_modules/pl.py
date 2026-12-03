@@ -103,11 +103,159 @@ def _arbeitslosengeld_received_last_month(
     )
     received_m3_to_m5 = object_to_bool_categorical(
         series=m3_to_m5_sample,
-        renaming={"[1] Ja": True, 2: False},
+        renaming={"[1] Ja": True, 2: False, "[2] Nein": False},
         ordered=True,
     )
     return received_all_samples.combine_first(received_m3_to_m5).astype(
         received_m3_to_m5.dtype
+    )
+
+
+# SOEP V42 no longer ships the harmonised religion variable `plh0258_h`. It is rebuilt
+# from the year-specific versions, using the category labels of the former `_h`
+# variable. Keys are the numeric codes of each version (the "[n]" label prefix).
+_CATHOLIC = "katholisch"
+_PROTESTANT = "evangelisch"
+_OTHER_CHRISTIAN = "Andere christliche el.gemeinschaft"
+_ORTHODOX = "Christlich orthodox"
+_ISLAMIC = "Islamische Religionsgemeinschaft"
+_SHIITE = "Schiitische Rel.gemeinschaft"
+_ALEVI = "Alevitische Rel.gemeinschaft"
+_OTHER_RELIGION = "Andere Religionsgemeinschaft"
+_NONE = "Konfessionslos"
+_MULTIPLE = "Mehrfachnennung"
+# "Member of a Christian religion" without the denomination follow-up.
+_CHRISTIAN_UNSPECIFIED = "Christlich, ohne Angabe der Konfession"
+
+_CONFESSION_SINGLE_CHOICE = {
+    # 1990: details for "other" religion.
+    "plh0258_v3": {1: _ISLAMIC, 2: _ORTHODOX, 3: _OTHER_CHRISTIAN},
+    # 2003
+    "plh0258_v6": {
+        1: _CATHOLIC,
+        2: _PROTESTANT,
+        3: _OTHER_CHRISTIAN,
+        4: _OTHER_RELIGION,
+        5: _NONE,
+    },
+    # 2007, 2011
+    "plh0258_v7": {
+        1: _CATHOLIC,
+        2: _PROTESTANT,
+        3: _OTHER_CHRISTIAN,
+        4: _ISLAMIC,
+        5: _OTHER_RELIGION,
+        6: _NONE,
+    },
+    # 2015
+    "plh0258_v8": {
+        1: _CATHOLIC,
+        2: _PROTESTANT,
+        3: _OTHER_CHRISTIAN,
+        4: _ISLAMIC,
+        5: _OTHER_RELIGION,
+        6: _NONE,
+        7: _CHRISTIAN_UNSPECIFIED,
+    },
+    # 2013, 2016-2021, 2023, 2025
+    "plh0258_v9": {
+        1: _CATHOLIC,
+        2: _PROTESTANT,
+        3: _OTHER_CHRISTIAN,
+        4: _ISLAMIC,
+        5: _OTHER_RELIGION,
+        6: _NONE,
+        7: _CHRISTIAN_UNSPECIFIED,
+    },
+}
+# Denomination follow-ups asked in the `plh0258_v9` years.
+_CONFESSION_CHRISTIAN_DETAIL = {
+    1: _CATHOLIC,
+    2: _PROTESTANT,
+    3: _ORTHODOX,
+    4: _OTHER_CHRISTIAN,
+}
+_CONFESSION_ISLAMIC_DETAIL = {1: _SHIITE, 2: _ISLAMIC, 3: _ALEVI, 4: _ISLAMIC}
+# Yes/no indicators of 1990, 1991 and 1997; several "yes" are a multiple response.
+_CONFESSION_INDICATOR = {
+    "plh0258_v1": _CATHOLIC,
+    "plh0258_v2": _PROTESTANT,
+    "plh0258_v4": _OTHER_CHRISTIAN,
+    "plh0258_v5": _OTHER_RELIGION,
+    "plh0258_v12": _CATHOLIC,
+    "plh0258_v13": _OTHER_RELIGION,
+    "plh0258_v14": _NONE,
+}
+
+
+def _label_code(series: pd.Series) -> pd.Series:
+    """Extract the numeric SOEP code of a labelled Series; missing codes become NA.
+
+    Args:
+        series: A raw Series of labels such as "[1] Ja" (or bare numbers).
+
+    Returns:
+        The non-negative codes as a nullable integer Series.
+    """
+    code = pd.to_numeric(
+        series.astype("string").str.extract(r"^\[?(-?\d+)\]?", expand=False),
+        errors="coerce",
+    ).astype("Int64")
+    return code.where(code >= 0)
+
+
+def _confession_specific(
+    single_choice: dict[str, pd.Series],
+    christian_detail: pd.Series,
+    islamic_detail: pd.Series,
+    indicators: dict[str, pd.Series],
+) -> pd.Series:
+    """Rebuild the harmonised religious affiliation from the year-specific versions.
+
+    Args:
+        single_choice: The single-choice versions, keyed by raw variable name.
+        christian_detail: The Christian denomination follow-up (`plh0258_v10`).
+        islamic_detail: The Islamic denomination follow-up (`plh0258_v11`).
+        indicators: The yes/no indicators of 1990, 1991 and 1997.
+
+    Returns:
+        The religious affiliation as a categorical Series.
+    """
+    index = christian_detail.index
+    result = pd.Series(pd.NA, index=index, dtype="string")
+    for name, series in single_choice.items():
+        mapped = _label_code(series).map(_CONFESSION_SINGLE_CHOICE[name])
+        result = result.fillna(mapped.astype("string"))
+
+    christian = _label_code(christian_detail).map(_CONFESSION_CHRISTIAN_DETAIL)
+    refine_christian = christian.notna() & result.isin(
+        [_CHRISTIAN_UNSPECIFIED, _OTHER_CHRISTIAN, _CATHOLIC, _PROTESTANT]
+    )
+    result = result.mask(refine_christian, christian.astype("string"))
+    islamic = _label_code(islamic_detail).map(_CONFESSION_ISLAMIC_DETAIL)
+    refine_islamic = islamic.notna() & (result == _ISLAMIC)
+    result = result.mask(refine_islamic, islamic.astype("string"))
+
+    said_yes = pd.DataFrame(
+        {
+            name: _label_code(series).eq(1).fillna(value=False).astype(bool)
+            for name, series in indicators.items()
+        },
+        index=index,
+    )
+    by_category = said_yes.T.groupby(
+        [_CONFESSION_INDICATOR[name] for name in said_yes.columns]
+    ).any()
+    n_named = by_category.sum(axis=0)
+    single = by_category.T.idxmax(axis=1)
+    from_indicators = pd.Series(pd.NA, index=index, dtype="string")
+    from_indicators = from_indicators.mask(n_named == 1, single.astype("string"))
+    from_indicators = from_indicators.mask(n_named > 1, _MULTIPLE)
+    result = result.fillna(from_indicators.astype("string"))
+
+    categories = pd.Series(sorted(result.dropna().unique()), dtype="string[pyarrow]")
+    return result.astype("string[pyarrow]").astype(
+        pd.CategoricalDtype(categories=categories, ordered=False)
     )
 
 
@@ -309,65 +457,65 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         ordered=True,
     )
     out["med_sleep_disorder_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0011_v1"],
+        series=raw_data["ple0011i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_diabetes_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0012_v1"],
+        series=raw_data["ple0012i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_asthma_pl"] = object_to_bool_categorical(
-        raw_data["ple0013_v1"],
+        raw_data["ple0013i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_heart_disease_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0014_v1"],
+        series=raw_data["ple0014i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_cancer_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0015_v1"],
+        series=raw_data["ple0015i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_stroke_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0016_v1"],
+        series=raw_data["ple0016i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_migraine_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0017_v1"],
+        series=raw_data["ple0017i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_hypertension_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0018_v1"],
+        series=raw_data["ple0018i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_depression_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0019_v1"],
+        series=raw_data["ple0019i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_dementia_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0020_v1"],
+        series=raw_data["ple0020i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_joint_disease_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0021_v1"],
+        series=raw_data["ple0021i01"],
         renaming={"[1] genannt": True},
     )
     out["med_back_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0022_v1"],
+        series=raw_data["ple0022i01"],
         renaming={"[1] genannt": True},
     )
     out["med_other_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0023_v1"],
+        series=raw_data["ple0023i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
@@ -503,7 +651,26 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         ordered=True,
     )
     out["confession"] = object_to_str_categorical(raw_data["plh0258_v9"])
-    out["confession_specific"] = object_to_str_categorical(raw_data["plh0258_h"])
+    out["confession_specific"] = _confession_specific(
+        single_choice={
+            "plh0258_v3": raw_data["plh0258_v3"],
+            "plh0258_v6": raw_data["plh0258_v6"],
+            "plh0258_v7": raw_data["plh0258_v7"],
+            "plh0258_v8": raw_data["plh0258_v8"],
+            "plh0258_v9": raw_data["plh0258_v9"],
+        },
+        christian_detail=raw_data["plh0258_v10"],
+        islamic_detail=raw_data["plh0258_v11"],
+        indicators={
+            "plh0258_v1": raw_data["plh0258_v1"],
+            "plh0258_v2": raw_data["plh0258_v2"],
+            "plh0258_v4": raw_data["plh0258_v4"],
+            "plh0258_v5": raw_data["plh0258_v5"],
+            "plh0258_v12": raw_data["plh0258_v12"],
+            "plh0258_v13": raw_data["plh0258_v13"],
+            "plh0258_v14": raw_data["plh0258_v14"],
+        },
+    )
     out["norm_child_suffers_under_6"] = object_to_str_categorical(
         series=raw_data["plh0298_v1"],
         renaming={

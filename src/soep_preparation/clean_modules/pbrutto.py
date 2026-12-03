@@ -113,6 +113,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
             "[34] Pflegevater,-mutter": "Parent",
             "[35] Schwiegervater,-mutter,(Ehe-/LPartner v.Eltern)": "Parent",
             "[36] Grossvater,-mutter": "Other relative",
+            "[37] Urgrossmutter, -vater": "Other relative",  # new in V42
             "[40] Geschwister, Schwager/Schwaegerin [bis 2011]": "Other relative",
             "[41] Leibliche/r Bruder,Schwester": "Other relative",
             "[42] Halbbruder,-schwester": "Other relative",
@@ -129,6 +130,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
             "[70] Nicht verwandte/verschwaegerte Person [bis 2011]": "Other",
             "[71] Sonstige": "Other",
             "[71] keine Angabe": "Other",
+            71: "Other",  # unlabelled from V42 on
             "[99] Stellung zu HV unbekannt": "Other",
         },
     )

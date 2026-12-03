@@ -384,7 +384,11 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["part_time_employed_month_10"] = _combine_versions_employed_m(
         data_v1=raw_data["kal1b010_v1"],
-        renaming_v1={"[1] genannt": "Part-time employed"},
+        # V42 labels October "[1] Ja" while the other months keep "[1] genannt".
+        renaming_v1={
+            "[1] genannt": "Part-time employed",
+            "[1] Ja": "Part-time employed",
+        },
         data_v2=raw_data["kal1b010_v2"],
         renaming_v2={
             "[1] genannt": "Part-time employed",

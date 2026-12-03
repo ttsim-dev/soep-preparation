@@ -849,7 +849,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["in_public_service"] = object_to_bool_categorical(
         series=raw_data["pgoeffd"],
-        renaming={"[2] nein": False, "[1] ja": True},
+        renaming={"[2] nein": False, "[1] ja": True, "[2] Nein": False, "[1] Ja": True},
         ordered=True,
     )
     out["firm_size"] = object_to_str_categorical(raw_data["pgallbet"])
