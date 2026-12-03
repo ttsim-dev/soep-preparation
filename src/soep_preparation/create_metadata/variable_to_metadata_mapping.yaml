@@ -36,6 +36,7 @@ active_work_search_last_four_weeks:
     - 2022
     - 2023
     - 2024
+    - 2025
 actual_working_hours_w:
   dtype: double[pyarrow]
   module: pgen
@@ -82,6 +83,7 @@ actual_working_hours_w:
     - 2022
     - 2023
     - 2024
+    - 2025
 age:
   dtype: int8[pyarrow]
   module: pequiv
@@ -128,6 +130,7 @@ age:
     - 2022
     - 2023
     - 2024
+    - 2025
 alterssicherung_landwirte_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -174,6 +177,7 @@ alterssicherung_landwirte_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 alterssicherung_landwirte_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -220,6 +224,7 @@ alterssicherung_landwirte_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 altersteilzeit:
   dtype:
     categorical:
@@ -311,6 +316,7 @@ arbeitslosengeld_2_currently_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_2_m_hh:
   dtype: double[pyarrow]
   module: pequiv_hl
@@ -357,6 +363,7 @@ arbeitslosengeld_2_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_2_m_hh_hl:
   dtype: double[pyarrow]
   module: hl
@@ -381,6 +388,7 @@ arbeitslosengeld_2_m_hh_hl:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_2_m_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -427,6 +435,7 @@ arbeitslosengeld_2_m_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_2_number_of_months_hh:
   dtype: int8[pyarrow]
   module: hl
@@ -451,6 +460,7 @@ arbeitslosengeld_2_number_of_months_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_2_y_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -497,6 +507,7 @@ arbeitslosengeld_2_y_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_received_last_month:
   dtype:
     categorical:
@@ -538,6 +549,7 @@ arbeitslosengeld_received_last_month:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosengeld_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -584,6 +596,7 @@ arbeitslosengeld_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 arbeitslosenhilfe_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -630,6 +643,7 @@ arbeitslosenhilfe_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 bafög_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -676,6 +690,7 @@ bafög_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 beamtenpension_supplementary_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -722,6 +737,7 @@ beamtenpension_supplementary_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 beamtenpension_supplementary_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -768,6 +784,7 @@ beamtenpension_supplementary_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 beamtenpension_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -814,6 +831,7 @@ beamtenpension_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 beamtenpension_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -860,6 +878,7 @@ beamtenpension_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 berufsständische_altersvorsorge_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -906,6 +925,7 @@ berufsständische_altersvorsorge_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 berufsständische_altersvorsorge_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -952,6 +972,7 @@ berufsständische_altersvorsorge_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 betreuungsgeld_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -998,6 +1019,7 @@ betreuungsgeld_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 betriebliche_altersversorgung_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -1044,6 +1066,7 @@ betriebliche_altersversorgung_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 betriebliche_altersversorgung_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -1090,6 +1113,7 @@ betriebliche_altersversorgung_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 birth_federal_state:
   dtype:
     categorical:
@@ -1156,6 +1180,7 @@ birth_federal_state:
     - 2022
     - 2023
     - 2024
+    - 2025
 birth_month:
   dtype: int8[pyarrow]
   module: ppathl_bioedu
@@ -1217,6 +1242,7 @@ birth_month_ppathl:
     - 2022
     - 2023
     - 2024
+    - 2025
 birth_year:
   dtype: int16[pyarrow]
   module: pbrutto
@@ -1262,6 +1288,7 @@ birth_year:
     - 2022
     - 2023
     - 2024
+    - 2025
 birth_year_child:
   dtype: int16[pyarrow]
   module: biobirth
@@ -1375,6 +1402,7 @@ bmi:
     - 2022
     - 2023
     - 2024
+    - 2025
 bmi_health:
   dtype: double[pyarrow]
   module: health
@@ -1421,6 +1449,7 @@ bmi_health:
     - 2022
     - 2023
     - 2024
+    - 2025
 bmi_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -1447,6 +1476,7 @@ bmi_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 bmi_pl:
   dtype: double[pyarrow]
   module: pl
@@ -1516,6 +1546,7 @@ born_in_germany:
     - 2022
     - 2023
     - 2024
+    - 2025
 building_year_hh_max:
   dtype: int16[pyarrow]
   module: hgen
@@ -1562,6 +1593,7 @@ building_year_hh_max:
     - 2022
     - 2023
     - 2024
+    - 2025
 building_year_hh_min:
   dtype: int16[pyarrow]
   module: hgen
@@ -1608,6 +1640,7 @@ building_year_hh_min:
     - 2022
     - 2023
     - 2024
+    - 2025
 child_number:
   dtype: int8[pyarrow]
   module: biobirth
@@ -1627,6 +1660,7 @@ children_care_facility_costs_m:
     - 2019
     - 2021
     - 2023
+    - 2025
 christmas_bonus_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -1673,6 +1707,7 @@ christmas_bonus_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 civil_servant:
   dtype: bool[pyarrow]
   module: pgen
@@ -1719,6 +1754,7 @@ civil_servant:
     - 2022
     - 2023
     - 2024
+    - 2025
 confession:
   dtype:
     categorical:
@@ -1740,6 +1776,7 @@ confession:
     - 2020
     - 2021
     - 2023
+    - 2025
 confession_specific:
   dtype:
     categorical:
@@ -1748,7 +1785,9 @@ confession_specific:
         - Andere Religionsgemeinschaft
         - Andere christliche el.gemeinschaft
         - Christlich orthodox
+        - Christlich, ohne Angabe der Konfession
         - Islamische Religionsgemeinschaft
+        - Jüdisch
         - Konfessionslos
         - Mehrfachnennung
         - Schiitische Rel.gemeinschaft
@@ -1774,6 +1813,7 @@ confession_specific:
     - 2020
     - 2021
     - 2023
+    - 2025
 consumer_debt_value_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -1865,6 +1905,7 @@ contractual_working_hours_w:
     - 2022
     - 2023
     - 2024
+    - 2025
 country_of_birth:
   dtype:
     categorical:
@@ -2014,6 +2055,7 @@ country_of_birth:
         - Russian Federation
         - Rwanda
         - Samoa
+        - Sao Tome and Principe
         - Saudi Arabia
         - Senegal
         - Serbia
@@ -2053,6 +2095,7 @@ country_of_birth:
         - Uzbekistan
         - Venezuela
         - Vietnam
+        - Western Sahara
         - Yemen
         - Zambia
         - Zimbabwe
@@ -2102,6 +2145,7 @@ country_of_birth:
     - 2022
     - 2023
     - 2024
+    - 2025
 cpi:
   dtype: double[pyarrow]
   module: pequiv
@@ -2148,6 +2192,7 @@ cpi:
     - 2022
     - 2023
     - 2024
+    - 2025
 disability_degree:
   dtype: int8[pyarrow]
   module: pl
@@ -2191,6 +2236,7 @@ disability_degree:
     - 2022
     - 2023
     - 2024
+    - 2025
 early_retirement_number_of_months:
   dtype: int8[pyarrow]
   module: pkal
@@ -2237,6 +2283,7 @@ early_retirement_number_of_months:
     - 2022
     - 2023
     - 2024
+    - 2025
 earnings_from_dependent_employment_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2283,6 +2330,7 @@ earnings_from_dependent_employment_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 earnings_from_first_job_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2329,6 +2377,7 @@ earnings_from_first_job_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 earnings_from_second_job_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2375,6 +2424,7 @@ earnings_from_second_job_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 earnings_from_self_employment_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2421,6 +2471,7 @@ earnings_from_self_employment_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 earnings_from_work_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2467,6 +2518,7 @@ earnings_from_work_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 education_casmin:
   dtype:
     categorical:
@@ -2527,6 +2579,7 @@ education_casmin:
     - 2022
     - 2023
     - 2024
+    - 2025
 education_casmin_cat:
   dtype: int8[pyarrow]
   module: pgen
@@ -2573,6 +2626,7 @@ education_casmin_cat:
     - 2022
     - 2023
     - 2024
+    - 2025
 education_isced:
   dtype:
     categorical:
@@ -2606,6 +2660,7 @@ education_isced:
     - 2022
     - 2023
     - 2024
+    - 2025
 education_isced_97:
   dtype:
     categorical:
@@ -2668,6 +2723,7 @@ education_isced_cat:
     - 2022
     - 2023
     - 2024
+    - 2025
 ehegattenunterhalt_received_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -2714,6 +2770,7 @@ ehegattenunterhalt_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 ehepartner_p_id:
   dtype: int32[pyarrow]
   module: ppathl_pgen
@@ -2760,6 +2817,7 @@ ehepartner_p_id:
     - 2022
     - 2023
     - 2024
+    - 2025
 eigenheimzulage_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -2806,6 +2864,7 @@ eigenheimzulage_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 employed:
   dtype: bool[pyarrow]
   module: pgen
@@ -2852,6 +2911,7 @@ employed:
     - 2022
     - 2023
     - 2024
+    - 2025
 employed_full_time:
   dtype: bool[pyarrow]
   module: pgen
@@ -2898,6 +2958,7 @@ employed_full_time:
     - 2022
     - 2023
     - 2024
+    - 2025
 employed_in_at_least_one_month:
   dtype: bool[pyarrow]
   module: pkal
@@ -2944,6 +3005,7 @@ employed_in_at_least_one_month:
     - 2022
     - 2023
     - 2024
+    - 2025
 employed_part_time:
   dtype: bool[pyarrow]
   module: pgen
@@ -2990,6 +3052,7 @@ employed_part_time:
     - 2022
     - 2023
     - 2024
+    - 2025
 employed_y:
   dtype: bool[pyarrow]
   module: pequiv
@@ -3036,6 +3099,7 @@ employed_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 employment_ended_business_closure:
   dtype:
     categorical:
@@ -3136,6 +3200,7 @@ employment_ended_reason_harmonized_pl:
     - 2022
     - 2023
     - 2024
+    - 2025
 employment_ended_reason_pgen:
   dtype:
     categorical:
@@ -3203,6 +3268,7 @@ employment_ended_reason_pgen:
     - 2022
     - 2023
     - 2024
+    - 2025
 employment_ended_reason_pl:
   dtype:
     categorical:
@@ -3244,6 +3310,7 @@ employment_ended_reason_pl:
     - 2022
     - 2023
     - 2024
+    - 2025
 employment_level:
   dtype:
     categorical:
@@ -3297,6 +3364,7 @@ employment_level:
     - 2022
     - 2023
     - 2024
+    - 2025
 employment_status:
   dtype:
     categorical:
@@ -3354,6 +3422,7 @@ employment_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 federal_state_of_residence:
   dtype:
     categorical:
@@ -3420,6 +3489,7 @@ federal_state_of_residence:
     - 2022
     - 2023
     - 2024
+    - 2025
 financial_assets_value_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -3469,11 +3539,11 @@ firm_size:
   dtype:
     categorical:
       categories:
-        - GE 20 LT 200
-        - GE 200 LT 2000
-        - GE 2000
-        - LT 20
-        - Selbstaendig, ohne Mitarbeitende
+        - 20 bis unter 200
+        - 200 bis unter 2000
+        - 2000 und mehr
+        - Selbstständig ohne Mitarbeitende
+        - Unter 20
       categories_dtype: string
       ordered: false
   module: pgen
@@ -3520,6 +3590,7 @@ firm_size:
     - 2022
     - 2023
     - 2024
+    - 2025
 firm_size_detailed_but_inconsistent_categories:
   dtype:
     categorical:
@@ -3527,14 +3598,14 @@ firm_size_detailed_but_inconsistent_categories:
         - 100 bis unter 200
         - 11 bis unter 20
         - 20 bis unter 100
+        - 20 bis unter 200 (1984-1998)
         - 200 bis unter 2000
         - 2000 und mehr
         - 5 bis 10
-        - '91 bis 04: 5 bis unter 20'
-        - Selbstaendig-ohne Mitarb.
+        - 5 bis unter 20 (1991-2004)
+        - Selbstständig ohne Mitarbeitende
+        - Unter 20 (1984-1990)
         - Unter 5
-        - 'bis 90: unter 20'
-        - 'bis 98: 20 bis unter 200'
       categories_dtype: string
       ordered: false
   module: pgen
@@ -3581,71 +3652,78 @@ firm_size_detailed_but_inconsistent_categories:
     - 2022
     - 2023
     - 2024
+    - 2025
 first_nationality:
   dtype:
     categorical:
       categories:
         - Afghanistan
-        - Africa
         - Albania
         - Algeria
         - Angola
+        - Area not listed in the country list
         - Argentina
         - Armenia
         - Australia
         - Austria
         - Azerbaijan
         - Bahamas
+        - Bahrain
         - Bangladesh
         - Belarus
         - Belgium
-        - Benelux
         - Benin
         - Bolivia
-        - Bosnia/Herzegovina
+        - Bosnia and Herzegovina
         - Botswana
         - Brazil
         - Bulgaria
         - Burkina Faso
+        - Burundi
         - Cambodia
         - Cameroon
         - Canada
         - Cape Verde
-        - Caucasus
         - Chad
-        - Chechnya
         - Chile
         - China
         - Colombia
         - Congo
+        - Congo, Democratic Republic
         - Costa Rica
         - Cote d'Ivoire
         - Croatia
         - Cuba
+        - Cyprus
         - Czechia
         - Denmark
+        - Dominica
         - Dominican Republic
         - Ecuador
         - Egypt
         - El Salvador
+        - Equatorial Guinea
         - Eritrea
         - Estonia
         - Ethiopia
-        - Ethnic minorities (e.g. Yazidis, Roma)
         - Finland
         - France
+        - Gabon
         - Gambia
         - Georgia
         - Germany
         - Ghana
-        - Great Britain
         - Greece
+        - Guatemala
         - Guinea
+        - Guinea-Bissau
+        - Guyana
+        - Haiti
         - Honduras
+        - Hong Kong
         - Hungary
         - India
         - Indonesia
-        - Ingushetia
         - Iran
         - Iraq
         - Ireland
@@ -3654,26 +3732,29 @@ first_nationality:
         - Jamaica
         - Japan
         - Jordan
-        - Kabardino-Balkaria
         - Kazakhstan
         - Kenya
-        - Korea
         - Kosovo
-        - Kosovo Albanians
-        - Kurdistan
+        - Kuwait
         - Kyrgyzstan
+        - Laos
         - Latvia
         - Lebanon
+        - Lesotho
+        - Liberia
         - Libya
         - Lithuania
         - Luxembourg
-        - Macedonia
+        - Macau
         - Madagascar
         - Malaysia
         - Mali
+        - Malta
+        - Mauritania
         - Mauritius
         - Mexico
         - Moldova
+        - Monaco
         - Mongolia
         - Montenegro
         - Morocco
@@ -3686,9 +3767,11 @@ first_nationality:
         - Nicaragua
         - Niger
         - Nigeria
+        - North Macedonia
         - Norway
         - Pakistan
         - Palestine
+        - Panama
         - Paraguay
         - Peru
         - Philippines
@@ -3706,13 +3789,19 @@ first_nationality:
         - Singapore
         - Slovakia
         - Slovenia
+        - Solomon Islands
         - Somalia
         - South Africa
+        - South Korea
+        - South Sudan
         - Spain
         - Sri Lanka
+        - St. Kitts and Nevis
         - St. Lucia
+        - St. Vincent and the Grenadines
         - Stateless
         - Sudan
+        - Suriname
         - Sweden
         - Switzerland
         - Syria
@@ -3721,18 +3810,20 @@ first_nationality:
         - Tanzania
         - Thailand
         - Togo
+        - Tonga
         - Tunisia
         - Turkey
         - Turkmenistan
         - Uganda
         - Ukraine
+        - United Arab Emirates
+        - United Kingdom
         - United States
         - Uruguay
         - Uzbekistan
         - Venezuela
         - Vietnam
         - Yemen
-        - Yugoslavia/Montenegro-Serbia
         - Zambia
         - Zimbabwe
       categories_dtype: string
@@ -3777,6 +3868,11 @@ first_nationality:
     - 2018
     - 2019
     - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
 first_pension_receipt_year:
   dtype: int16[pyarrow]
   module: pequiv_pkal
@@ -3823,6 +3919,7 @@ first_pension_receipt_year:
     - 2022
     - 2023
     - 2024
+    - 2025
 fourteenth_monthly_salary_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -3869,6 +3966,7 @@ fourteenth_monthly_salary_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 frailty:
   dtype: double[pyarrow]
   module: pequiv_pl
@@ -3915,6 +4013,7 @@ frailty:
     - 2022
     - 2023
     - 2024
+    - 2025
 frailty_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -3961,6 +4060,7 @@ frailty_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 frailty_pl:
   dtype: double[pyarrow]
   module: pl
@@ -3998,6 +4098,7 @@ frailty_pl:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_01:
   dtype:
     categorical:
@@ -4050,6 +4151,7 @@ full_time_employed_month_01:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_02:
   dtype:
     categorical:
@@ -4102,6 +4204,7 @@ full_time_employed_month_02:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_03:
   dtype:
     categorical:
@@ -4154,6 +4257,7 @@ full_time_employed_month_03:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_04:
   dtype:
     categorical:
@@ -4206,6 +4310,7 @@ full_time_employed_month_04:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_05:
   dtype:
     categorical:
@@ -4258,6 +4363,7 @@ full_time_employed_month_05:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_06:
   dtype:
     categorical:
@@ -4310,6 +4416,7 @@ full_time_employed_month_06:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_07:
   dtype:
     categorical:
@@ -4362,6 +4469,7 @@ full_time_employed_month_07:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_08:
   dtype:
     categorical:
@@ -4414,6 +4522,7 @@ full_time_employed_month_08:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_09:
   dtype:
     categorical:
@@ -4466,6 +4575,7 @@ full_time_employed_month_09:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_10:
   dtype:
     categorical:
@@ -4518,6 +4628,7 @@ full_time_employed_month_10:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_11:
   dtype:
     categorical:
@@ -4570,6 +4681,7 @@ full_time_employed_month_11:
     - 2022
     - 2023
     - 2024
+    - 2025
 full_time_employed_month_12:
   dtype:
     categorical:
@@ -4622,6 +4734,7 @@ full_time_employed_month_12:
     - 2022
     - 2023
     - 2024
+    - 2025
 future_employment_intention:
   dtype:
     categorical:
@@ -4666,6 +4779,7 @@ future_employment_intention:
     - 2022
     - 2023
     - 2024
+    - 2025
 gender:
   dtype:
     categorical:
@@ -4718,6 +4832,7 @@ gender:
     - 2022
     - 2023
     - 2024
+    - 2025
 general_trust:
   dtype:
     categorical:
@@ -4778,6 +4893,11 @@ german:
     - 2018
     - 2019
     - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
 gesetzliche_rente_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -4824,6 +4944,7 @@ gesetzliche_rente_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 gesetzliche_rente_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -4870,6 +4991,7 @@ gesetzliche_rente_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 gesetzliche_unfallversicherung_rente_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -4916,6 +5038,7 @@ gesetzliche_unfallversicherung_rente_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 gesetzliche_unfallversicherung_rente_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -4962,6 +5085,7 @@ gesetzliche_unfallversicherung_rente_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 gross_labor_income_previous_month_m:
   dtype: double[pyarrow]
   module: pgen
@@ -5008,6 +5132,7 @@ gross_labor_income_previous_month_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 gross_overall_wealth_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -5108,6 +5233,7 @@ grundsicherung_im_alter_currently_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 grundsicherung_im_alter_currently_received_m_hh:
   dtype: double[pyarrow]
   module: hl
@@ -5133,6 +5259,7 @@ grundsicherung_im_alter_currently_received_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 grundsicherung_im_alter_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -5179,6 +5306,7 @@ grundsicherung_im_alter_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 grundsicherung_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -5225,6 +5353,7 @@ grundsicherung_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 heating_costs_m_hh:
   dtype: double[pyarrow]
   module: hgen
@@ -5269,6 +5398,7 @@ heating_costs_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 heating_costs_reason_missing:
   dtype:
     categorical:
@@ -5290,6 +5420,7 @@ heating_costs_reason_missing:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_financial_assets_value_a:
   dtype: double[pyarrow]
   module: hwealth
@@ -5603,7 +5734,7 @@ hh_soep_sample:
         - 2019 Lesbian-Gay-Bisexual (LGB) persons
         - 2019 Top shareholders
         - 2022 Refreshment
-        - 2024 Refreshment
+        - 2024 Refreshment (excluding EU foreigners)
         - IAB-BAMF-SOEP 2016 Refugees (2013-2015)
         - IAB-BAMF-SOEP 2016 Refugees/family (2013-2015)
         - IAB-BAMF-SOEP 2017 Refugees (2013-2016)
@@ -5613,9 +5744,10 @@ hh_soep_sample:
         - IAB-SOEP 2015 Migration (2009-2013)
         - IAB-SOEP 2020 Migration
         - IAB-SOEP 2020 Migration - skilled-worker immigration
-        - IAB-SOEP 2022 Refreshment
-        - IAB-SOEP 2023 Refreshment
-        - IAB-SOEP 2024 Refreshment
+        - IAB-SOEP 2022 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2023 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2024 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2024 Refreshment (EU foreigners)
       categories_dtype: str
       ordered: false
   module: hpathl_design
@@ -5685,7 +5817,7 @@ hh_soep_sample_hpathl:
         - 2019 Lesbian-Gay-Bisexual (LGB) persons
         - 2019 Top shareholders
         - 2022 Refreshment
-        - 2024 Refreshment
+        - 2024 Refreshment (excluding EU foreigners)
         - IAB-BAMF-SOEP 2016 Refugees (2013-2015)
         - IAB-BAMF-SOEP 2016 Refugees/family (2013-2015)
         - IAB-BAMF-SOEP 2017 Refugees (2013-2016)
@@ -5695,9 +5827,10 @@ hh_soep_sample_hpathl:
         - IAB-SOEP 2015 Migration (2009-2013)
         - IAB-SOEP 2020 Migration
         - IAB-SOEP 2020 Migration - skilled-worker immigration
-        - IAB-SOEP 2022 Refreshment
-        - IAB-SOEP 2023 Refreshment
-        - IAB-SOEP 2024 Refreshment
+        - IAB-SOEP 2022 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2023 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2024 Migration - skilled-worker immigration top-up
+        - IAB-SOEP 2024 Refreshment (EU foreigners)
       categories_dtype: string
       ordered: false
   module: hpathl
@@ -5744,6 +5877,7 @@ hh_soep_sample_hpathl:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_staying_probability:
   dtype: double[pyarrow]
   module: hpathl
@@ -5790,6 +5924,7 @@ hh_staying_probability:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_strat:
   dtype: int16[pyarrow]
   module: design
@@ -5853,6 +5988,7 @@ hh_type_one_digit:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_type_two_digits:
   dtype:
     categorical:
@@ -5926,6 +6062,7 @@ hh_type_two_digits:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_vehicles_value_a:
   dtype: double[pyarrow]
   module: hwealth
@@ -6002,6 +6139,7 @@ hh_weighting_factor:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_weighting_factor_new_only:
   dtype: double[pyarrow]
   module: hpathl
@@ -6048,6 +6186,7 @@ hh_weighting_factor_new_only:
     - 2022
     - 2023
     - 2024
+    - 2025
 hh_weighting_factor_without_new:
   dtype: double[pyarrow]
   module: hpathl
@@ -6094,6 +6233,7 @@ hh_weighting_factor_without_new:
     - 2022
     - 2023
     - 2024
+    - 2025
 highest_education:
   dtype:
     categorical:
@@ -6147,6 +6287,7 @@ highest_education:
     - 2022
     - 2023
     - 2024
+    - 2025
 hilfe_zum_lebensunterhalt_received_hh:
   dtype:
     categorical:
@@ -6188,6 +6329,7 @@ hilfe_zum_lebensunterhalt_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 holiday_bonus_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -6234,6 +6376,7 @@ holiday_bonus_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 hourly_wage_current:
   dtype: double[pyarrow]
   module: pl
@@ -6309,6 +6452,7 @@ hours_care_workday:
     - 2022
     - 2023
     - 2024
+    - 2025
 hours_childcare_sat:
   dtype: double[pyarrow]
   module: pl
@@ -6404,6 +6548,7 @@ hours_childcare_workday:
     - 2022
     - 2023
     - 2024
+    - 2025
 hours_errands_sat:
   dtype: double[pyarrow]
   module: pl
@@ -6679,6 +6824,7 @@ hours_housework_workday:
     - 2022
     - 2023
     - 2024
+    - 2025
 hours_repairs_sat:
   dtype: double[pyarrow]
   module: pl
@@ -6896,6 +7042,8 @@ hours_work_workday:
     - 2021
     - 2022
     - 2023
+    - 2024
+    - 2025
 hours_worked_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -6942,6 +7090,7 @@ hours_worked_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 immigration_history:
   dtype:
     categorical:
@@ -7069,6 +7218,7 @@ importance_faith:
     - 2019
     - 2021
     - 2023
+    - 2025
 importance_faith_v2:
   dtype:
     categorical:
@@ -7155,6 +7305,7 @@ in_education:
     - 2022
     - 2023
     - 2024
+    - 2025
 in_public_service:
   dtype:
     categorical:
@@ -7207,6 +7358,7 @@ in_public_service:
     - 2022
     - 2023
     - 2024
+    - 2025
 income_after_tax_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -7253,6 +7405,7 @@ income_after_tax_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 income_before_tax_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -7299,6 +7452,7 @@ income_before_tax_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 income_from_interest_dividends_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -7345,6 +7499,7 @@ income_from_interest_dividends_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 income_from_rental_leasing_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -7391,6 +7546,7 @@ income_from_rental_leasing_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 individual_staying_probability:
   dtype: double[pyarrow]
   module: ppathl
@@ -7437,6 +7593,7 @@ individual_staying_probability:
     - 2022
     - 2023
     - 2024
+    - 2025
 individual_weighting_factor:
   dtype: double[pyarrow]
   module: ppathl
@@ -7483,6 +7640,7 @@ individual_weighting_factor:
     - 2022
     - 2023
     - 2024
+    - 2025
 individual_weighting_factor_new_only:
   dtype: double[pyarrow]
   module: ppathl
@@ -7529,6 +7687,7 @@ individual_weighting_factor_new_only:
     - 2022
     - 2023
     - 2024
+    - 2025
 individual_weighting_factor_without_new:
   dtype: double[pyarrow]
   module: ppathl
@@ -7575,6 +7734,7 @@ individual_weighting_factor_without_new:
     - 2022
     - 2023
     - 2024
+    - 2025
 interview_result_one_digit:
   dtype:
     categorical:
@@ -7661,7 +7821,7 @@ interview_result_two_digits:
         - Other unclear cases
         - Participated with gap, gap data collected later
         - Participated with gap, without gap data
-        - Permanently not usable
+        - Permanently not usable (interview permanently impossible, mentally unable)
         - Permanently untraceable
         - Person interview, but no household interview
         - Untraceable during fieldwork
@@ -7710,6 +7870,7 @@ interview_result_two_digits:
     - 2022
     - 2023
     - 2024
+    - 2025
 interview_status:
   dtype:
     categorical:
@@ -7720,7 +7881,8 @@ interview_status:
         - Erstmals zu befragende neue Person
         - Erwachsenes Haushaltsmitglied, aber keine Befragungsperson
         - Jugendliche Befragungsperson
-        - 'Nicht zu befragen, da finaler Ausfall seit Vorwelle '
+        - Nicht zu befragen, da finaler Ausfall aufgrund 2-Jahres-Regel
+        - Nicht zu befragen, da finaler Ausfall seit Vorwelle
         - Nicht zu befragen, da harter Verweigerer in Vorwelle/n
         - Noch nicht zu befragende alte Person
         - Noch nicht zu befragende neue Person
@@ -7770,6 +7932,7 @@ interview_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 irregularly_or_marginally_employed:
   dtype: bool[pyarrow]
   module: pgen
@@ -7816,6 +7979,7 @@ irregularly_or_marginally_employed:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_currently_received_m_hh:
   dtype: double[pyarrow]
   module: hl
@@ -7862,6 +8026,7 @@ kindergeld_currently_received_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_m_hh:
   dtype: double[pyarrow]
   module: pequiv_hl
@@ -7908,6 +8073,7 @@ kindergeld_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_m_hh_hl:
   dtype: double[pyarrow]
   module: hl
@@ -7953,6 +8119,7 @@ kindergeld_m_hh_hl:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_m_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -7999,6 +8166,7 @@ kindergeld_m_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_received_hh:
   dtype:
     categorical:
@@ -8040,6 +8208,7 @@ kindergeld_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindergeld_y_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -8086,6 +8255,7 @@ kindergeld_y_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_currently_received_hh:
   dtype:
     categorical:
@@ -8113,6 +8283,7 @@ kinderzuschlag_currently_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_currently_received_m_hh:
   dtype: double[pyarrow]
   module: hl
@@ -8134,6 +8305,7 @@ kinderzuschlag_currently_received_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_m_hh:
   dtype: double[pyarrow]
   module: pequiv_hl
@@ -8180,6 +8352,7 @@ kinderzuschlag_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_m_hh_hl:
   dtype: double[pyarrow]
   module: hl
@@ -8201,6 +8374,7 @@ kinderzuschlag_m_hh_hl:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_m_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -8247,6 +8421,7 @@ kinderzuschlag_m_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_received_last_year_hh:
   dtype:
     categorical:
@@ -8274,6 +8449,7 @@ kinderzuschlag_received_last_year_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 kinderzuschlag_y_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -8320,6 +8496,7 @@ kinderzuschlag_y_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindesunterhalt_received_m:
   dtype: double[pyarrow]
   module: pequiv_pl
@@ -8366,6 +8543,7 @@ kindesunterhalt_received_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindesunterhalt_received_m_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -8412,6 +8590,7 @@ kindesunterhalt_received_m_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 kindesunterhalt_received_m_pl:
   dtype: double[pyarrow]
   module: pl
@@ -8469,6 +8648,7 @@ kindesunterhalt_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 knappschaftliche_rente_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -8515,6 +8695,7 @@ knappschaftliche_rente_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 knappschaftliche_rente_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -8561,6 +8742,7 @@ knappschaftliche_rente_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 kriegsopferversorgung_rente_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -8607,6 +8789,7 @@ kriegsopferversorgung_rente_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 kriegsopferversorgung_rente_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -8653,12 +8836,13 @@ kriegsopferversorgung_rente_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 labor_force_status:
   dtype:
     categorical:
       categories:
         - Employed
-        - Employed but inactive in the last 7 days (since 2000)
+        - Employed but inactive in the last 7 days (since 1999)
         - 'NE: 65 years and older'
         - 'NE: but occasional secondary job (1985-2016)'
         - 'NE: but paid secondary job (since 2017)'
@@ -8716,6 +8900,7 @@ labor_force_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 life_satisfaction_low_to_high:
   dtype: int8[pyarrow]
   module: pl
@@ -8762,6 +8947,7 @@ life_satisfaction_low_to_high:
     - 2022
     - 2023
     - 2024
+    - 2025
 living_space_hh:
   dtype: double[pyarrow]
   module: hgen
@@ -8808,6 +8994,7 @@ living_space_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 marital_status:
   dtype:
     categorical:
@@ -8867,6 +9054,7 @@ marital_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_asthma_pl:
   dtype:
     categorical:
@@ -8885,6 +9073,7 @@ med_asthma_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_back_pl:
   dtype:
     categorical:
@@ -8902,6 +9091,7 @@ med_back_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_cancer:
   dtype:
     categorical:
@@ -8921,6 +9111,7 @@ med_cancer:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_cancer_pequiv:
   dtype:
     categorical:
@@ -8940,6 +9131,7 @@ med_cancer_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_cancer_pl:
   dtype:
     categorical:
@@ -8958,6 +9150,7 @@ med_cancer_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_dementia_pl:
   dtype:
     categorical:
@@ -8976,6 +9169,7 @@ med_dementia_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_depression_pl:
   dtype:
     categorical:
@@ -8994,6 +9188,7 @@ med_depression_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_diabetes:
   dtype:
     categorical:
@@ -9013,6 +9208,7 @@ med_diabetes:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_diabetes_pequiv:
   dtype:
     categorical:
@@ -9032,6 +9228,7 @@ med_diabetes_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_diabetes_pl:
   dtype:
     categorical:
@@ -9050,6 +9247,7 @@ med_diabetes_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_difficulty_demanding_activities_pl:
   dtype:
     categorical:
@@ -9123,6 +9321,7 @@ med_difficulty_dressing_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_difficulty_getting_out_of_bed:
   dtype:
     categorical:
@@ -9174,6 +9373,7 @@ med_difficulty_getting_out_of_bed:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_difficulty_housework:
   dtype:
     categorical:
@@ -9225,6 +9425,7 @@ med_difficulty_housework:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_difficulty_shopping:
   dtype:
     categorical:
@@ -9276,6 +9477,7 @@ med_difficulty_shopping:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_difficulty_stairs:
   dtype:
     categorical:
@@ -9404,6 +9606,7 @@ med_health_satisfaction_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_heart_disease:
   dtype:
     categorical:
@@ -9423,6 +9626,7 @@ med_heart_disease:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_heart_disease_pequiv:
   dtype:
     categorical:
@@ -9442,6 +9646,7 @@ med_heart_disease_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_heart_disease_pl:
   dtype:
     categorical:
@@ -9460,6 +9665,7 @@ med_heart_disease_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_height:
   dtype: double[pyarrow]
   module: pequiv_pl
@@ -9486,6 +9692,7 @@ med_height:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_height_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -9512,6 +9719,7 @@ med_height_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_height_pl:
   dtype: double[pyarrow]
   module: pl
@@ -9579,6 +9787,7 @@ med_hospital_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_hypertension:
   dtype:
     categorical:
@@ -9598,6 +9807,7 @@ med_hypertension:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_hypertension_pequiv:
   dtype:
     categorical:
@@ -9617,6 +9827,7 @@ med_hypertension_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_hypertension_pl:
   dtype:
     categorical:
@@ -9635,6 +9846,7 @@ med_hypertension_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_joint_disease:
   dtype:
     categorical:
@@ -9653,6 +9865,7 @@ med_joint_disease:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_joint_disease_pequiv:
   dtype:
     categorical:
@@ -9671,6 +9884,7 @@ med_joint_disease_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_joint_disease_pl:
   dtype:
     categorical:
@@ -9688,6 +9902,7 @@ med_joint_disease_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_mental_illness_pequiv:
   dtype:
     categorical:
@@ -9707,6 +9922,7 @@ med_mental_illness_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_migraine_pl:
   dtype:
     categorical:
@@ -9725,6 +9941,7 @@ med_migraine_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_other_pl:
   dtype:
     categorical:
@@ -9743,6 +9960,7 @@ med_other_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_sleep_disorder_pl:
   dtype:
     categorical:
@@ -9760,6 +9978,7 @@ med_sleep_disorder_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_smoker_pl:
   dtype:
     categorical:
@@ -9783,6 +10002,7 @@ med_smoker_pl:
     - 2020
     - 2021
     - 2022
+    - 2024
 med_stroke:
   dtype:
     categorical:
@@ -9802,6 +10022,7 @@ med_stroke:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_stroke_pequiv:
   dtype:
     categorical:
@@ -9821,6 +10042,7 @@ med_stroke_pequiv:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_stroke_pl:
   dtype:
     categorical:
@@ -9839,6 +10061,7 @@ med_stroke_pl:
     - 2019
     - 2021
     - 2023
+    - 2025
 med_subjective_status:
   dtype:
     categorical:
@@ -9885,6 +10108,7 @@ med_subjective_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_subjective_status_pequiv:
   dtype:
     categorical:
@@ -9931,6 +10155,7 @@ med_subjective_status_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_subjective_status_pl:
   dtype:
     categorical:
@@ -9977,6 +10202,7 @@ med_subjective_status_pl:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_weight:
   dtype: double[pyarrow]
   module: pequiv_pl
@@ -10003,6 +10229,7 @@ med_weight:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_weight_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -10029,6 +10256,7 @@ med_weight_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 med_weight_pl:
   dtype: double[pyarrow]
   module: pl
@@ -10099,6 +10327,7 @@ migration_background:
     - 2022
     - 2023
     - 2024
+    - 2025
 military:
   dtype: bool[pyarrow]
   module: pgen
@@ -10145,6 +10374,7 @@ military:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_01:
   dtype:
     categorical:
@@ -10176,6 +10406,7 @@ minijob_employed_month_01:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_02:
   dtype:
     categorical:
@@ -10207,6 +10438,7 @@ minijob_employed_month_02:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_03:
   dtype:
     categorical:
@@ -10238,6 +10470,7 @@ minijob_employed_month_03:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_04:
   dtype:
     categorical:
@@ -10269,6 +10502,7 @@ minijob_employed_month_04:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_05:
   dtype:
     categorical:
@@ -10300,6 +10534,7 @@ minijob_employed_month_05:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_06:
   dtype:
     categorical:
@@ -10331,6 +10566,7 @@ minijob_employed_month_06:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_07:
   dtype:
     categorical:
@@ -10362,6 +10598,7 @@ minijob_employed_month_07:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_08:
   dtype:
     categorical:
@@ -10393,6 +10630,7 @@ minijob_employed_month_08:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_09:
   dtype:
     categorical:
@@ -10424,6 +10662,7 @@ minijob_employed_month_09:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_10:
   dtype:
     categorical:
@@ -10455,6 +10694,7 @@ minijob_employed_month_10:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_11:
   dtype:
     categorical:
@@ -10486,6 +10726,7 @@ minijob_employed_month_11:
     - 2022
     - 2023
     - 2024
+    - 2025
 minijob_employed_month_12:
   dtype:
     categorical:
@@ -10517,6 +10758,7 @@ minijob_employed_month_12:
     - 2022
     - 2023
     - 2024
+    - 2025
 month_interview:
   dtype: int8[pyarrow]
   module: pgen
@@ -10563,6 +10805,7 @@ month_interview:
     - 2022
     - 2023
     - 2024
+    - 2025
 months_worked_last_job:
   dtype: double[pyarrow]
   module: pl
@@ -10608,6 +10851,7 @@ months_worked_last_job:
     - 2022
     - 2023
     - 2024
+    - 2025
 motor_disability:
   dtype: bool[pyarrow]
   module: pl
@@ -10654,6 +10898,7 @@ motor_disability:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_number_of_months:
   dtype: int8[pyarrow]
   module: pkal
@@ -10700,6 +10945,7 @@ mutterschaftsgeld_number_of_months:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received:
   dtype:
     categorical:
@@ -10752,6 +10998,7 @@ mutterschaftsgeld_received:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_last_month:
   dtype:
     categorical:
@@ -10792,6 +11039,7 @@ mutterschaftsgeld_received_last_month:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_last_month_m:
   dtype: double[pyarrow]
   module: pl
@@ -10827,6 +11075,7 @@ mutterschaftsgeld_received_last_month_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_m:
   dtype: double[pyarrow]
   module: pl
@@ -10867,6 +11116,7 @@ mutterschaftsgeld_received_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_pkal:
   dtype:
     categorical:
@@ -10919,6 +11169,7 @@ mutterschaftsgeld_received_pkal:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_pl:
   dtype:
     categorical:
@@ -10960,6 +11211,7 @@ mutterschaftsgeld_received_pl:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschaftsgeld_received_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -11006,6 +11258,7 @@ mutterschaftsgeld_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 mutterschutz_elternzeit:
   dtype: bool[pyarrow]
   module: pgen
@@ -11052,6 +11305,7 @@ mutterschutz_elternzeit:
     - 2022
     - 2023
     - 2024
+    - 2025
 net_labor_income_m_average:
   dtype: double[pyarrow]
   module: pl
@@ -11092,6 +11346,7 @@ net_labor_income_m_average:
     - 2022
     - 2023
     - 2024
+    - 2025
 net_labor_income_previous_month_m:
   dtype: double[pyarrow]
   module: pgen
@@ -11138,6 +11393,7 @@ net_labor_income_previous_month_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 net_overall_wealth_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -11440,6 +11696,7 @@ not_employed:
     - 2022
     - 2023
     - 2024
+    - 2025
 number_of_children:
   dtype: int8[pyarrow]
   module: biobirth
@@ -11491,6 +11748,7 @@ number_of_children_living_in_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 number_of_months_employed:
   dtype: int8[pyarrow]
   module: pkal
@@ -11537,6 +11795,7 @@ number_of_months_employed:
     - 2022
     - 2023
     - 2024
+    - 2025
 number_of_months_pension_receipt_or_retirement:
   dtype: int8[pyarrow]
   module: pkal
@@ -11583,6 +11842,7 @@ number_of_months_pension_receipt_or_retirement:
     - 2022
     - 2023
     - 2024
+    - 2025
 number_of_persons_hh:
   dtype: int8[pyarrow]
   module: pequiv
@@ -11629,6 +11889,7 @@ number_of_persons_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 obese:
   dtype: bool[pyarrow]
   module: pequiv_pl
@@ -11655,6 +11916,7 @@ obese:
     - 2022
     - 2023
     - 2024
+    - 2025
 obese_pequiv:
   dtype: bool[pyarrow]
   module: pequiv
@@ -11681,6 +11943,7 @@ obese_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 obese_pl:
   dtype: bool[pyarrow]
   module: pl
@@ -11712,11 +11975,11 @@ occupation_status:
         - Angestellte, qualifizierte Tätigkeit
         - Angestellte, umfassende Führungsaufgaben
         - Arbeiter*innen in der Landwirtschaft (1990 Ost)
-        - Arbeiter*innen, keine weitere Angaben
+        - Arbeiter*innen, keine weiteren Angaben
         - Auszubildende (1984-1999)
-        - Auszubildende / Lehrlinge, keine weiteren Angaben
         - Auszubildende, gewerblich-technisch (ab 2000)
         - Auszubildende, kaufmännisch (ab 2000)
+        - Auszubildende, keine weitere Angaben
         - Beamt*innen, einfacher Dienst
         - Beamt*innen, gehobener Dienst
         - Beamt*innen, höherer Dienst
@@ -11729,29 +11992,29 @@ occupation_status:
         - Freiberuflich Tätige mit Hochschulabschluss, 1-9 Mitarbeitende (ab 2000)
         - Freiberuflich Tätige mit Hochschulabschluss, 10+ Mitarbeitende (ab 2000)
         - Gelernte und Facharbeiter*innen
-        - Geschäftsführende Gesellschafter*innen und vergl. angestellte Personen im eigenen
+        - Geschäftsführende Gesellschafter*innen und vergleichbare Angestellte im eigenen
           Betrieb (ab 2019)
-        - Höhere Leitungsfunktion in der Landwirtschaft (1990 Ost)
+        - Höhere Leitungsfunktionen in der Landwirtschaft (1990 Ost)
         - Meister*innen, Polier*innen
-        - 'NE: Altersteilzeit mit Arbeitszeit Null'
-        - 'NE: im Militär-/Zivildienst'
+        - Mithelfende Familienangehörige
+        - 'NE: Altersteilzeit mit Arbeitszeit null'
         - 'NE: arbeitslos gemeldet'
+        - 'NE: im Militär-/Zivildienst'
         - 'NE: in Ausbildung, inkl. Weiterbildung, Berufsausbildung, Lehre'
         - 'NE: in Rentenbezug'
-        - 'Nicht erwerbstätig (NE): keine weitere Angaben'
+        - 'Nicht Erwerbstätig (NE): keine weiteren Angaben'
         - Selbstständige Landwirt*innen
         - Selbstständige Landwirt*innen ohne Mitarbeitende (ab 2000)
         - Selbstständige Landwirt*innen, 1-9 Mitarbeitende (ab 2000)
         - Selbstständige Landwirt*innen, 10+ Mitarbeitende (ab 2000)
-        - Selbstständige, keine weitere Angaben
+        - Selbstständige, keine weiteren Angaben
+        - Sonstige Selbssttändige, 1-9 Mitarbeitende (ab 1997)
         - Sonstige Selbstständige
-        - Sonstige Selbstständige ohne Mitarbeiter (ab 1997)
-        - Sonstige Selbstständige, 1-9 Mitarbeiter (ab 1997)
-        - Sonstige Selbstständige, 10+ Mitarbeiter
+        - Sonstige Selbstständige ohne Mitarbeitende (ab 1997)
+        - Sonstige Selbstständige, 10+ Mitarbeitende
         - Ungelernte Arbeiter*innen
         - Volontär*innen, Praktikant*innen
         - Vorarbeiter*innen, Kolonnenführer*innen
-        - mithelfende Familienangehörige
       categories_dtype: string
       ordered: false
   module: pgen
@@ -11798,6 +12061,7 @@ occupation_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 operation_maintenance_costs_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -11844,6 +12108,7 @@ operation_maintenance_costs_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 other_bonuses_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -11890,6 +12155,7 @@ other_bonuses_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 other_pension_survivor_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -11936,6 +12202,7 @@ other_pension_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 other_pension_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -11982,6 +12249,7 @@ other_pension_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 own_pension_gross_m:
   dtype: double[pyarrow]
   module: pl
@@ -12010,6 +12278,7 @@ own_pension_gross_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 p_id_child:
   dtype: int32[pyarrow]
   module: biobirth
@@ -12071,6 +12340,7 @@ p_id_mother:
     - 2022
     - 2023
     - 2024
+    - 2025
 p_id_mother_1:
   dtype: int32[pyarrow]
   module: bioparen
@@ -12094,6 +12364,7 @@ paid_into_private_rente:
   survey_years:
     - 2013
     - 2018
+    - 2025
 part_time_employed_month_01:
   dtype:
     categorical:
@@ -12146,6 +12417,7 @@ part_time_employed_month_01:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_02:
   dtype:
     categorical:
@@ -12198,6 +12470,7 @@ part_time_employed_month_02:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_03:
   dtype:
     categorical:
@@ -12250,6 +12523,7 @@ part_time_employed_month_03:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_04:
   dtype:
     categorical:
@@ -12302,6 +12576,7 @@ part_time_employed_month_04:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_05:
   dtype:
     categorical:
@@ -12354,6 +12629,7 @@ part_time_employed_month_05:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_06:
   dtype:
     categorical:
@@ -12406,6 +12682,7 @@ part_time_employed_month_06:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_07:
   dtype:
     categorical:
@@ -12458,6 +12735,7 @@ part_time_employed_month_07:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_08:
   dtype:
     categorical:
@@ -12510,6 +12788,7 @@ part_time_employed_month_08:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_09:
   dtype:
     categorical:
@@ -12562,6 +12841,7 @@ part_time_employed_month_09:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_10:
   dtype:
     categorical:
@@ -12573,6 +12853,20 @@ part_time_employed_month_10:
   module: pkal
   reference: previous_year
   survey_years:
+    - 1984
+    - 1985
+    - 1986
+    - 1987
+    - 1988
+    - 1989
+    - 1990
+    - 1991
+    - 1992
+    - 1993
+    - 1994
+    - 1995
+    - 1996
+    - 1997
     - 1998
     - 1999
     - 2000
@@ -12596,6 +12890,11 @@ part_time_employed_month_10:
     - 2018
     - 2019
     - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
 part_time_employed_month_11:
   dtype:
     categorical:
@@ -12648,6 +12947,7 @@ part_time_employed_month_11:
     - 2022
     - 2023
     - 2024
+    - 2025
 part_time_employed_month_12:
   dtype:
     categorical:
@@ -12700,6 +13000,7 @@ part_time_employed_month_12:
     - 2022
     - 2023
     - 2024
+    - 2025
 partner_p_id:
   dtype: int32[pyarrow]
   module: ppathl
@@ -12746,15 +13047,16 @@ partner_p_id:
     - 2022
     - 2023
     - 2024
+    - 2025
 partnership_status:
   dtype:
     categorical:
       categories:
-        - Ehepartner / eingetragener Partner
+        - Ehepartner / eingetr. Partner
         - Lebenspartner
         - kein Partner im Haushalt
         - unklar
-        - wahrscheinlich Ehepartner / eingetragen
+        - wahrscheinlich Ehepartner / eingetr. Partner
         - wahrscheinlich Lebenspartner
       categories_dtype: string
       ordered: false
@@ -12802,12 +13104,14 @@ partnership_status:
     - 2022
     - 2023
     - 2024
+    - 2025
 party_affiliation:
   dtype:
     categorical:
       categories:
         - AfD
         - Andere
+        - BSW
         - Buendnis90/Gruene
         - Buendnis90/Gruene/Die Linke
         - CDU
@@ -12882,6 +13186,7 @@ party_affiliation:
     - 2022
     - 2023
     - 2024
+    - 2025
 party_affiliation_dummy:
   dtype: bool[pyarrow]
   module: pl
@@ -12928,6 +13233,7 @@ party_affiliation_dummy:
     - 2022
     - 2023
     - 2024
+    - 2025
 party_affiliation_intensity:
   dtype:
     categorical:
@@ -12983,6 +13289,7 @@ party_affiliation_intensity:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_in_at_least_one_month:
   dtype: bool[pyarrow]
   module: pkal
@@ -13029,6 +13336,7 @@ pension_receipt_or_retirement_in_at_least_one_month:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_01:
   dtype:
     categorical:
@@ -13080,6 +13388,7 @@ pension_receipt_or_retirement_month_01:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_02:
   dtype:
     categorical:
@@ -13131,6 +13440,7 @@ pension_receipt_or_retirement_month_02:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_03:
   dtype:
     categorical:
@@ -13182,6 +13492,7 @@ pension_receipt_or_retirement_month_03:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_04:
   dtype:
     categorical:
@@ -13233,6 +13544,7 @@ pension_receipt_or_retirement_month_04:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_05:
   dtype:
     categorical:
@@ -13284,6 +13596,7 @@ pension_receipt_or_retirement_month_05:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_06:
   dtype:
     categorical:
@@ -13335,6 +13648,7 @@ pension_receipt_or_retirement_month_06:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_07:
   dtype:
     categorical:
@@ -13386,6 +13700,7 @@ pension_receipt_or_retirement_month_07:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_08:
   dtype:
     categorical:
@@ -13437,6 +13752,7 @@ pension_receipt_or_retirement_month_08:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_09:
   dtype:
     categorical:
@@ -13488,6 +13804,7 @@ pension_receipt_or_retirement_month_09:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_10:
   dtype:
     categorical:
@@ -13539,6 +13856,7 @@ pension_receipt_or_retirement_month_10:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_11:
   dtype:
     categorical:
@@ -13590,6 +13908,7 @@ pension_receipt_or_retirement_month_11:
     - 2022
     - 2023
     - 2024
+    - 2025
 pension_receipt_or_retirement_month_12:
   dtype:
     categorical:
@@ -13641,6 +13960,7 @@ pension_receipt_or_retirement_month_12:
     - 2022
     - 2023
     - 2024
+    - 2025
 person_number_surveyed:
   dtype: int8[pyarrow]
   module: pl
@@ -13729,6 +14049,7 @@ pflegegeld_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 place_of_residence_1989:
   dtype:
     categorical:
@@ -13782,6 +14103,7 @@ place_of_residence_1989:
     - 2022
     - 2023
     - 2024
+    - 2025
 place_of_residence_current:
   dtype:
     categorical:
@@ -13834,6 +14156,7 @@ place_of_residence_current:
     - 2022
     - 2023
     - 2024
+    - 2025
 political_interest:
   dtype:
     categorical:
@@ -13887,6 +14210,7 @@ political_interest:
     - 2022
     - 2023
     - 2024
+    - 2025
 political_spectrum_left_to_right:
   dtype: int8[pyarrow]
   module: pl
@@ -13943,6 +14267,7 @@ private_altersvorsorge_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 private_altersvorsorge_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -13989,6 +14314,7 @@ private_altersvorsorge_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 private_insurances_value_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -14080,6 +14406,7 @@ private_rente_contribution_m:
     - 2022
     - 2023
     - 2024
+    - 2025
 private_rente_contribution_m_2013:
   dtype: double[pyarrow]
   module: pl
@@ -14126,6 +14453,7 @@ private_rente_contribution_m_2013:
     - 2022
     - 2023
     - 2024
+    - 2025
 private_rente_contribution_m_2018:
   dtype: double[pyarrow]
   module: pl
@@ -14172,6 +14500,7 @@ private_rente_contribution_m_2018:
     - 2022
     - 2023
     - 2024
+    - 2025
 private_rente_number_of_months_paid_in:
   dtype: int8[pyarrow]
   module: pl
@@ -14179,6 +14508,7 @@ private_rente_number_of_months_paid_in:
   survey_years:
     - 2013
     - 2018
+    - 2025
 private_transfers_received_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -14225,6 +14555,7 @@ private_transfers_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 profit_sharing_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -14271,6 +14602,7 @@ profit_sharing_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 property_value_primary_residence_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -14362,6 +14694,7 @@ received_unemployment_benefits:
     - 2022
     - 2023
     - 2024
+    - 2025
 receives_own_pension:
   dtype:
     categorical:
@@ -14403,6 +14736,7 @@ receives_own_pension:
     - 2022
     - 2023
     - 2024
+    - 2025
 reduced_earning_capacity_or_severely_disabled:
   dtype:
     categorical:
@@ -14453,6 +14787,7 @@ reduced_earning_capacity_or_severely_disabled:
     - 2022
     - 2023
     - 2024
+    - 2025
 refugee_status:
   dtype:
     categorical:
@@ -14515,6 +14850,7 @@ registered_unemployed:
     - 2022
     - 2023
     - 2024
+    - 2025
 relationship_to_head_of_hh:
   dtype:
     categorical:
@@ -14571,6 +14907,7 @@ relationship_to_head_of_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 relationship_to_hh:
   dtype:
     categorical:
@@ -14729,6 +15066,7 @@ religion_father:
     - 2022
     - 2023
     - 2024
+    - 2025
 religion_mother:
   dtype:
     categorical:
@@ -14766,6 +15104,7 @@ religion_mother:
     - 2022
     - 2023
     - 2024
+    - 2025
 rent_minus_heating_costs_m_hh:
   dtype: double[pyarrow]
   module: hgen
@@ -14812,6 +15151,7 @@ rent_minus_heating_costs_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 rented_or_owned:
   dtype:
     categorical:
@@ -14867,6 +15207,7 @@ rented_or_owned:
     - 2022
     - 2023
     - 2024
+    - 2025
 residence_childhood:
   dtype:
     categorical:
@@ -14921,6 +15262,7 @@ residence_childhood:
     - 2022
     - 2023
     - 2024
+    - 2025
 retired:
   dtype: bool[pyarrow]
   module: pgen
@@ -14967,6 +15309,7 @@ retired:
     - 2022
     - 2023
     - 2024
+    - 2025
 rgroup20:
   dtype: int8[pyarrow]
   module: cirdef
@@ -15018,6 +15361,7 @@ riester_rente_survivor_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 riester_rente_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -15064,6 +15408,7 @@ riester_rente_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 rv_id:
   dtype: int32[pyarrow]
   module: ppathl
@@ -15110,6 +15455,7 @@ rv_id:
     - 2022
     - 2023
     - 2024
+    - 2025
 school_costs_m:
   dtype: double[pyarrow]
   module: kidlong
@@ -15122,6 +15468,7 @@ school_costs_m:
     - 2019
     - 2021
     - 2023
+    - 2025
 self_employed:
   dtype: bool[pyarrow]
   module: pgen
@@ -15168,6 +15515,7 @@ self_employed:
     - 2022
     - 2023
     - 2024
+    - 2025
 sexual_orientation:
   dtype:
     categorical:
@@ -15221,6 +15569,7 @@ sexual_orientation:
     - 2022
     - 2023
     - 2024
+    - 2025
 sf12_bodily_pain_nbs:
   dtype: double[pyarrow]
   module: health
@@ -15456,6 +15805,7 @@ sf12_valid:
     - 2022
     - 2023
     - 2024
+    - 2025
 sf12_vitality_nbs:
   dtype: double[pyarrow]
   module: health
@@ -15523,6 +15873,7 @@ sozialhilfe_general_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 sozialhilfe_other_y_hh:
   dtype: double[pyarrow]
   module: pequiv
@@ -15569,6 +15920,7 @@ sozialhilfe_other_y_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 survey_status_current:
   dtype:
     categorical:
@@ -15649,6 +16001,7 @@ survey_status_current:
     - 2022
     - 2023
     - 2024
+    - 2025
 teaching_sample:
   dtype: bool[pyarrow]
   module: cirdef
@@ -15700,6 +16053,7 @@ tenure:
     - 2022
     - 2023
     - 2024
+    - 2025
 thirteenth_monthly_salary_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -15746,6 +16100,7 @@ thirteenth_monthly_salary_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 total_full_time_working_experience:
   dtype: double[pyarrow]
   module: pgen
@@ -15792,6 +16147,7 @@ total_full_time_working_experience:
     - 2022
     - 2023
     - 2024
+    - 2025
 total_part_time_working_experience:
   dtype: double[pyarrow]
   module: pgen
@@ -15838,6 +16194,7 @@ total_part_time_working_experience:
     - 2022
     - 2023
     - 2024
+    - 2025
 total_unemployment_experience:
   dtype: double[pyarrow]
   module: pgen
@@ -15884,6 +16241,7 @@ total_unemployment_experience:
     - 2022
     - 2023
     - 2024
+    - 2025
 trust_government_low_to_high:
   dtype: int8[pyarrow]
   module: pl
@@ -15913,6 +16271,17 @@ type_of_health_insurance_1999_to_2003:
     - 2001
     - 2002
     - 2003
+type_of_health_insurance_since_2004:
+  dtype:
+    categorical:
+      categories:
+        - In statutory health insurance
+        - Privately insured only
+      categories_dtype: string
+      ordered: false
+  module: pl
+  reference: current
+  survey_years:
     - 2004
     - 2005
     - 2006
@@ -15930,17 +16299,6 @@ type_of_health_insurance_1999_to_2003:
     - 2018
     - 2019
     - 2020
-type_of_health_insurance_since_2004:
-  dtype:
-    categorical:
-      categories:
-        - In statutory health insurance
-        - Privately insured only
-      categories_dtype: string
-      ordered: false
-  module: pl
-  reference: current
-  survey_years:
     - 2022
     - 2024
 unemployed_number_of_months:
@@ -15989,6 +16347,7 @@ unemployed_number_of_months:
     - 2022
     - 2023
     - 2024
+    - 2025
 unemployment_benefits_number_of_months:
   dtype: double[pyarrow]
   module: pkal
@@ -16035,6 +16394,7 @@ unemployment_benefits_number_of_months:
     - 2022
     - 2023
     - 2024
+    - 2025
 unterhalt_received_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -16081,6 +16441,7 @@ unterhalt_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 unterhaltsvorschuss_received_y:
   dtype: double[pyarrow]
   module: pequiv
@@ -16127,6 +16488,7 @@ unterhaltsvorschuss_received_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 vehicles_value_a:
   dtype: double[pyarrow]
   module: pwealth
@@ -16203,6 +16565,7 @@ vorruhestandsgeld_y:
     - 2022
     - 2023
     - 2024
+    - 2025
 werkstatt_für_behinderte:
   dtype: bool[pyarrow]
   module: pgen
@@ -16295,6 +16658,7 @@ wohngeld_m_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 wohngeld_m_hh_hl:
   dtype: double[pyarrow]
   module: hl
@@ -16341,6 +16705,7 @@ wohngeld_m_hh_hl:
     - 2022
     - 2023
     - 2024
+    - 2025
 wohngeld_m_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -16387,6 +16752,7 @@ wohngeld_m_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 wohngeld_received_hh:
   dtype:
     categorical:
@@ -16428,6 +16794,7 @@ wohngeld_received_hh:
     - 2022
     - 2023
     - 2024
+    - 2025
 wohngeld_y_hh_pequiv:
   dtype: double[pyarrow]
   module: pequiv
@@ -16474,6 +16841,7 @@ wohngeld_y_hh_pequiv:
     - 2022
     - 2023
     - 2024
+    - 2025
 year_moved_in:
   dtype: int16[pyarrow]
   module: hgen
@@ -16520,6 +16888,7 @@ year_moved_in:
     - 2022
     - 2023
     - 2024
+    - 2025
 year_of_death:
   dtype: int16[pyarrow]
   module: ppathl
@@ -16566,6 +16935,7 @@ year_of_death:
     - 2022
     - 2023
     - 2024
+    - 2025
 year_of_immigration:
   dtype: int16[pyarrow]
   module: ppathl
@@ -16612,6 +16982,7 @@ year_of_immigration:
     - 2022
     - 2023
     - 2024
+    - 2025
 years_worked_last_job:
   dtype: int8[pyarrow]
   module: pl
@@ -16657,3 +17028,4 @@ years_worked_last_job:
     - 2022
     - 2023
     - 2024
+    - 2025
