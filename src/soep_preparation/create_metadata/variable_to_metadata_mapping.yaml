@@ -15896,7 +15896,7 @@ trust_public_admin_low_to_high:
   reference: current
   survey_years:
     - 2018
-type_of_health_insurance_1999_to_2020:
+type_of_health_insurance_1999_to_2003:
   dtype:
     categorical:
       categories:
@@ -15930,7 +15930,7 @@ type_of_health_insurance_1999_to_2020:
     - 2018
     - 2019
     - 2020
-type_of_health_insurance_2022:
+type_of_health_insurance_since_2004:
   dtype:
     categorical:
       categories:

@@ -14,7 +14,7 @@ from soep_preparation.utilities.data_manipulator import (
     translate_categories,
 )
 
-_HEALTH_INSURANCE_2022_EN = {
+_HEALTH_INSURANCE_SINCE_2004_EN = {
     "Ausschließlich privat versichert": "Privately insured only",
     "In einer gesetzlichen Krankenversicherung": "In statutory health insurance",
 }
@@ -395,12 +395,14 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
     )
 
     # health and medical characteristics
-    out["type_of_health_insurance_1999_to_2020"] = object_to_str_categorical(
+    out["type_of_health_insurance_1999_to_2003"] = object_to_str_categorical(
         raw_data["ple0097_v1"]
     )
-    # there is no information on the type of health insurance in 2021
-    out["type_of_health_insurance_2022"] = translate_categories(
-        object_to_str_categorical(raw_data["ple0097_v2"]), _HEALTH_INSURANCE_2022_EN
+    # V42 splits `ple0097` into `_v1` (1999-2003) and `_v2` (2004-2020, 2022, 2024);
+    # there is no information on the type of health insurance in 2021 and 2023.
+    out["type_of_health_insurance_since_2004"] = translate_categories(
+        object_to_str_categorical(raw_data["ple0097_v2"]),
+        _HEALTH_INSURANCE_SINCE_2004_EN,
     )
     out["motor_disability"] = create_dummy(
         series=raw_data["plj0582"],
