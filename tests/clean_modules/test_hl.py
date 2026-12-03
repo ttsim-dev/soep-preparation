@@ -2,7 +2,10 @@
 
 import pandas as pd
 
-from soep_preparation.clean_modules.hl import _grundsicherung_im_alter_received
+from soep_preparation.clean_modules.hl import (
+    _grundsicherung_im_alter_received,
+    _hilfe_zum_lebensunterhalt_received,
+)
 
 
 def test_receipt_true_for_positive_amount():
@@ -31,3 +34,14 @@ def test_receipt_dtype_is_pyarrow_bool():
     amount = pd.Series([0.0, 500.0], dtype="float[pyarrow]")
     out = _grundsicherung_im_alter_received(amount)
     assert out.dtype == "bool[pyarrow]"
+
+
+def test_hilfe_zum_lebensunterhalt_not_applicable_is_non_receipt():
+    """Code -2 is the "No" answer; code -1 stays missing."""
+    out = _hilfe_zum_lebensunterhalt_received(
+        pd.Series(
+            ["[1] Ja", "[-2] Trifft nicht zu", "[-1] keine Angabe"], dtype="object"
+        )
+    )
+    assert out.iloc[:2].tolist() == [True, False]
+    assert pd.isna(out.iloc[2])
