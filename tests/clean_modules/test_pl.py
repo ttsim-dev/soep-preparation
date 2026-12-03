@@ -96,6 +96,7 @@ def test_confession_specific_rebuilds_harmonised_religion() -> None:
         },
         christian_detail=_labels("[3] Christlich orthodoxe Kirche", na, na, na, na, na),
         islamic_detail=_labels(na, "[3] Alevitische", na, na, na, na),
+        jewish={"plh0258_v15": empty, "plh0258_v16": empty},
         indicators={
             "plh0258_v1": _labels(na, na, na, "[1] Ja", na, na),
             "plh0258_v2": _labels(na, na, na, "[1] Ja", na, na),

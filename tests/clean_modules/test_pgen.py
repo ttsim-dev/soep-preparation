@@ -6,6 +6,7 @@ import pytest
 from soep_preparation.clean_modules.pgen import (
     _fail_if_expected_categories_absent,
     _first_nationality,
+    _self_employed_occupations,
 )
 
 
@@ -54,3 +55,16 @@ def test_first_nationality_fails_on_untranslated_iso3n_label() -> None:
     nation_iso3n = pd.Series(["[999] Atlantis"], dtype=object)
     with pytest.raises(ValueError, match="missing from the translation map"):
         _first_nationality(nation=nation, nation_iso3n=nation_iso3n)
+
+
+def test_self_employed_occupations_match_capitalised_labels() -> None:
+    """Self-employment labels are capitalised; V42 also has the typo "Selbssttändige"."""
+    occupation = pd.Series(
+        [
+            "Freiberuflich Tätige mit Hochschulabschluss",
+            "Selbstständige Landwirt*innen",
+            "Sonstige Selbssttändige, 1-9 Mitarbeitende (ab 1997)",
+            "Angestellte mit einfacher Tätigkeit",
+        ]
+    )
+    assert _self_employed_occupations(occupation) == occupation.iloc[:3].tolist()

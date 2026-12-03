@@ -124,6 +124,7 @@ _ALEVI = "Alevitische Rel.gemeinschaft"
 _OTHER_RELIGION = "Andere Religionsgemeinschaft"
 _NONE = "Konfessionslos"
 _MULTIPLE = "Mehrfachnennung"
+_JEWISH = "Jüdisch"
 # "Member of a Christian religion" without the denomination follow-up.
 _CHRISTIAN_UNSPECIFIED = "Christlich, ohne Angabe der Konfession"
 
@@ -208,6 +209,7 @@ def _confession_specific(
     single_choice: dict[str, pd.Series],
     christian_detail: pd.Series,
     islamic_detail: pd.Series,
+    jewish: dict[str, pd.Series],
     indicators: dict[str, pd.Series],
 ) -> pd.Series:
     """Rebuild the harmonised religious affiliation from the year-specific versions.
@@ -216,6 +218,8 @@ def _confession_specific(
         single_choice: The single-choice versions, keyed by raw variable name.
         christian_detail: The Christian denomination follow-up (`plh0258_v10`).
         islamic_detail: The Islamic denomination follow-up (`plh0258_v11`).
+        jewish: The Jewish-community indicators of 2023 and 2025 (`plh0258_v15`,
+            `plh0258_v16`); they refine "other religious community".
         indicators: The yes/no indicators of 1990, 1991 and 1997.
 
     Returns:
@@ -235,6 +239,11 @@ def _confession_specific(
     islamic = _label_code(islamic_detail).map(_CONFESSION_ISLAMIC_DETAIL)
     refine_islamic = islamic.notna() & (result == _ISLAMIC)
     result = result.mask(refine_islamic, islamic.astype("string"))
+    for series in jewish.values():
+        refine_jewish = _label_code(series).eq(1).fillna(value=False).astype(bool) & (
+            result.isna() | (result == _OTHER_RELIGION)
+        )
+        result = result.mask(refine_jewish, _JEWISH)
 
     said_yes = pd.DataFrame(
         {
@@ -663,6 +672,10 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         },
         christian_detail=raw_data["plh0258_v10"],
         islamic_detail=raw_data["plh0258_v11"],
+        jewish={
+            "plh0258_v15": raw_data["plh0258_v15"],
+            "plh0258_v16": raw_data["plh0258_v16"],
+        },
         indicators={
             "plh0258_v1": raw_data["plh0258_v1"],
             "plh0258_v2": raw_data["plh0258_v2"],

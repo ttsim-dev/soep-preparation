@@ -697,11 +697,13 @@ def _self_employed_occupations(
 ) -> list:
     """Occupation names that indicate self employment."""
     occupation_names = list(occupation.dropna().unique())
-    occupations_of_interest = re.compile("^.*Freiberufler.*$|^.*selb(st)?stä.*$")
+    # Case-insensitive: the labels read "Freiberuflich Tätige ...", "Selbstständige
+    # ...", and V42 contains the SOEP typo "Selbssttändige".
+    occupations_of_interest = re.compile(r"freiberuf|selb[st]*(ä|ae)nd", re.IGNORECASE)
     return [
         name
         for name in occupation_names
-        if occupations_of_interest.match(name) is not None
+        if occupations_of_interest.search(name) is not None
     ]
 
 
@@ -810,7 +812,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["military"] = create_dummy(
         series=out["occupation_status"],
-        value_for_comparison="NE: Wehr- und Zivildienst",
+        value_for_comparison="NE: im Militär-/Zivildienst",
     )
 
     out["employed"] = (
