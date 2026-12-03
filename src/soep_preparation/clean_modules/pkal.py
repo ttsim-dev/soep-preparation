@@ -120,7 +120,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["mutterschaftsgeld_received_pkal"] = object_to_bool_categorical(
         series=raw_data["kal2j01"],
-        renaming={"[2] Nein": False, "[1] genannt": True, "[1] Ja": True},
+        renaming={"[2] Nein": False, "[1] Ja": True},
         ordered=True,
     )
     out["mutterschaftsgeld_number_of_months"] = _mutterschaftsgeld_anzahl_monate(
@@ -384,11 +384,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["part_time_employed_month_10"] = _combine_versions_employed_m(
         data_v1=raw_data["kal1b010_v1"],
-        # V42 labels October "[1] Ja" while the other months keep "[1] genannt".
-        renaming_v1={
-            "[1] genannt": "Part-time employed",
-            "[1] Ja": "Part-time employed",
-        },
+        renaming_v1={"[1] Ja": "Part-time employed"},
         data_v2=raw_data["kal1b010_v2"],
         renaming_v2={
             "[1] genannt": "Part-time employed",

@@ -194,8 +194,6 @@ _COUNTRY_OF_BIRTH_EN = {
     "Vereinigte Staaten": "United States",
     "Vereinigtes Königreich": "United Kingdom",
     "Vietnam": "Vietnam",
-    "Weißrussland": "Belarus",
-    # V42 labels
     "Belarus": "Belarus",
     "São Tomé und Príncipe": "Sao Tome and Principe",
     "Westsahara": "Western Sahara",
@@ -208,21 +206,18 @@ _COUNTRY_OF_BIRTH_EN = {
 }
 
 
-# German labels of SOEP `mighist` (new in v42) to English. The source label of code 3
-# contains the typo "eingewandeter"; the corrected spelling is mapped as well.
+# German labels of SOEP `mighist` to English. The source label of code 3 contains the
+# typo "eingewandeter" and a trailing space.
 _IMMIGRATION_HISTORY_EN = {
     "Ohne Einwanderungsgeschichte": "Without immigration history",
     "Eingewanderte Person": "With immigration history",
-    "Nachkommen eingewandeter Person": "Descendants of immigrants",
-    "Nachkommen eingewanderter Person": "Descendants of immigrants",
-    # V42 ships this label with a trailing space.
     "Nachkommen eingewandeter Person ": "Descendants of immigrants",
     "Nachkommen mit einseitiger Einwanderungsgeschichte": (
         "One-sided immigration history"
     ),
 }
 
-# German labels of SOEP `mighist_info` (new in v42) to English.
+# German labels of SOEP `mighist_info` to English.
 _IMMIGRATION_HISTORY_INFO_EN = {
     "Keine (Gross-)Elterninformation": "No (grand-)parental information",
     "Mind. 1 (Gross-)Elterninformation verfuegbar": (
@@ -280,7 +275,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["place_of_residence_1989"] = object_to_str_categorical(raw_data["loc1989"])
     out["migration_background"] = object_to_str_categorical(raw_data["migback"])
-    # New in SOEP v42: immigration history following the Microcensus definition
+    # Immigration history following the Microcensus definition
     # (descendants of immigrants need both parents born abroad).
     out["immigration_history"], out["immigration_history_info"] = (
         clean_immigration_history(

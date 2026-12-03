@@ -32,7 +32,7 @@ def test_clean_immigration_history_translates_labels() -> None:
         mighist=pd.Series(
             [
                 "[1] Ohne Einwanderungsgeschichte",
-                "[3] Nachkommen eingewandeter Person",
+                "[3] Nachkommen eingewandeter Person ",
                 "[-1] keine Angabe",
             ],
             dtype="object",

@@ -50,8 +50,8 @@ to_english = {
     "IAB-SOEP 2022 Aufstockung": "IAB-SOEP 2022 Refreshment",
     "IAB-SOEP 2023 Aufstockung": "IAB-SOEP 2023 Refreshment",
     "IAB-SOEP 2024 Aufstockung": "IAB-SOEP 2024 Refreshment",
-    # V42 relabels the samples in `hpathl` ("Aufstockung" becomes "Auffrischung", and
-    # the 2024 refreshments and skilled-worker top-ups are spelled out).
+    # Sample labels in `hpathl` ("Auffrischung" instead of "Aufstockung"; the 2024
+    # refreshments and skilled-worker top-ups are spelled out).
     "1998 Auffrischung": "1998 Refreshment",
     "2000 Auffrischung": "2000 Refreshment",
     "2006 Auffrischung": "2006 Refreshment",

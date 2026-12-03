@@ -22,13 +22,10 @@ _EMPLOYMENT_STATUS_EN = {
     "Ausbildung, Lehre": "In education/training",
     "Nicht erwerbstätig": "Not employed",
     "Teilzeitbeschäftigung": "Part-time employed",
-    "Unregelmässig, geringfügig erwerbstät.": "Irregularly/marginally employed",
     "Voll erwerbstätig": "Full-time employed",
     "Werkstatt für behinderte Menschen (1998-2020)": (
         "Werkstatt für behinderte Menschen (1998-2020)"
     ),
-    "in Kurzarbeit (2021-2023)": "On short-time work (2021-2023)",
-    # V42 labels
     "Unregelmäßig, geringfügig erwerbstätig": "Irregularly/marginally employed",
     "In Kurzarbeit (2021-2023)": "On short-time work (2021-2023)",
 }
@@ -36,36 +33,15 @@ _EMPLOYMENT_STATUS_EN = {
 # `NE` = nicht erwerbstätig (not employed); kept as the SOEP code prefix.
 _LABOR_FORCE_STATUS_EN = {
     "Erwerbstätig": "Employed",
-    "Erwerbstätig, aber inaktiv in den letzten 7 Tagen (seit 2000)": (
-        "Employed but inactive in the last 7 days (since 1999)"
-    ),
     "NE: 65 Jahre und älter": "NE: 65 years and older",
-    "NE: Altersteilzeit mit Arbeitszeit Null": (
-        "NE: partial retirement with zero working hours"
-    ),
-    "NE: Mutterschutz/Elternzeit (seit 1991)": (
-        "NE: maternity/parental leave (since 1991)"
-    ),
-    "NE: aber bezahlte Arbeit in den letzten 7 Tagen (seit 1999)": (
-        "NE: but paid work in the last 7 days (since 1999)"
-    ),
-    "NE: aber bezahlte Nebentätigkeit (seit 2017)": (
-        "NE: but paid secondary job (since 2017)"
-    ),
     "NE: aber gelegentliche Nebentätigkeit (1985-2016)": (
         "NE: but occasional secondary job (1985-2016)"
     ),
     "NE: aber regelmäßig bezahlte Nebentätigkeit (1985-2016)": (
         "NE: but regularly paid secondary job (1985-2016)"
     ),
-    "NE: arbeitslos registriert": "NE: registered unemployed",
     "NE: derzeit in Ausbildung": "NE: currently in education/training",
     "NE: im Militär-/Zivildienst": "NE: in military/civilian service",
-    "Nicht erwerbstätig (NE): keine weitere Angabe": (
-        "Not employed (NE): no further information"
-    ),
-    # V42 relabels ("seit" -> "ab"; code 12 now reads "ab 1999" instead of
-    # "seit 2000"). They map to the same English categories as before.
     "Erwerbstätig, aber inaktiv in den letzten 7 Tagen (ab 1999)": (
         "Employed but inactive in the last 7 days (since 1999)"
     ),
@@ -88,44 +64,12 @@ _LABOR_FORCE_STATUS_EN = {
 }
 
 _REASON_EMPLOYMENT_ENDED_EN = {
-    "Arbeitserlaubnis nicht verlängert (seit 2019)": (
-        "Work permit not renewed (since 2019)"
-    ),
     "Arbeitsverhältnis befristet (1985-1998)": "Fixed-term employment (1985-1998)",
-    "Arbeitsverhältnis befristet, Ausbildungsverhältnis beendet (seit 1999)": (
-        "Fixed-term employment / apprenticeship ended (since 1999)"
-    ),
-    "Aufgabe eigenes Geschäfts": "Gave up own business",
     "Ausbildungsverhältnis beendet (1985-1998)": "Apprenticeship ended (1985-1998)",
-    "Betriebsstilllegung (1991-1998, seit 2001)": (
-        "Business closure (1991-1998, since 2001)"
-    ),
-    "Beurlaubung, Mutterschutz, Elternzeit (1991-1998, seit 2011)": (
-        "Leave of absence, maternity/parental leave (1991-1998, since 2011)"
-    ),
-    "Beurlaubung, freigstellt (1999-2010)": "Leave of absence, released (1999-2010)",
     "Eigene Kündigung": "Own resignation",
-    "Einvernehmliche Auflösung, Auflösungsvertrag (1985-1990, seit 1999)": (
-        "Mutual termination / termination agreement (1985-1990, since 1999)"
-    ),
     "Kündigung durch Arbeitgeber": "Dismissal by employer",
-    "Sonst. inkl. Stilllegung, Rente/Pension, beurlaubt, freigestellt (1987-1990)": (
-        "Other incl. closure, pension, leave, release (1987-1990)"
-    ),
-    "Sonst. inkl. Vorruhestand, Stilllegung, Rente/Pension, beurl., freig. (1985-1986)": (  # noqa: E501
-        "Other incl. early retirement, closure, pension, leave, release (1985-1986)"
-    ),
-    "Sonst. inkl. einvernehm. Auflösung/Auflösungsvertrag (1991-1998)": (
-        "Other incl. mutual termination/termination agreement (1991-1998)"
-    ),
     "Versetzung durch Betrieb (1985-1998)": "Transfer by employer (1985-1998)",
-    "Versetzung eigener Wunsch (1985-1998)": "Transfer at own request (1985-1998)",
     "Vorruhestandsregelung (1987-1998)": "Early-retirement scheme (1987-1998)",
-    "in Rente, Pension gegangen (seit 1991)": (
-        "Retired / went into pension (since 1991)"
-    ),
-    # V42 labels ("seit" -> "ab", abbreviations spelled out, typos fixed). They map to
-    # the same English categories as the V41 labels above.
     "Arbeitserlaubnis nicht verlängert (ab 2019)": (
         "Work permit not renewed (since 2019)"
     ),
@@ -311,14 +255,13 @@ _FIRST_NATIONALITY_EN = {
     "Usbekistan": "Uzbekistan",
     "Venezuela": "Venezuela",
     "Vietnam": "Vietnam",
-    "Weissruland": "Belarus",
-    "Belarus": "Belarus",  # V42 label
+    "Belarus": "Belarus",
     "Äthiopien": "Ethiopia",
 }
 
 
 # German labels of the ISO-3166 numeric nationality (SOEP `pgnationiso3n`, after
-# stripping the `[code]` prefix) to English. SOEP v42 provides `pgnation` only up to
+# stripping the `[code]` prefix) to English. SOEP provides `pgnation` only up to
 # 2020; from 2021 on the nationality is published in this coding only. English labels
 # follow the SOEP codebook, aligned with `_FIRST_NATIONALITY_EN` where both name the
 # same country.
@@ -646,7 +589,7 @@ def _fail_if_expected_categories_absent(
 def _first_nationality(nation: pd.Series, nation_iso3n: pd.Series) -> pd.Series:
     """Combine the ISO-3N nationality with the legacy SOEP nationality coding.
 
-    SOEP v42 provides `pgnation` (SOEP country list) only up to 2020; from 2021 on the
+    SOEP provides `pgnation` (SOEP country list) only up to 2020; from 2021 on the
     nationality is available only as `pgnationiso3n`. The ISO-3N value is used where
     present and the legacy value fills the remaining gaps. The legacy coding has
     multiple categories for ['Kurdistan', 'Malaysia', 'Montenegro'], which the
@@ -698,7 +641,7 @@ def _self_employed_occupations(
     """Occupation names that indicate self employment."""
     occupation_names = list(occupation.dropna().unique())
     # Case-insensitive: the labels read "Freiberuflich Tätige ...", "Selbstständige
-    # ...", and V42 contains the SOEP typo "Selbssttändige".
+    # ...", and one label contains the SOEP typo "Selbssttändige".
     occupations_of_interest = re.compile(
         r"freiberuf|selb[st]*(ä|ae)ndig", re.IGNORECASE
     )
@@ -788,6 +731,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
         series=out["first_nationality"], value_for_comparison="Germany"
     )
     out["refugee_status"] = object_to_str_categorical(raw_data["pgstatus_refu"])
+    out["confession_specific"] = object_to_str_categorical(raw_data["pgreli"])
     out["marital_status"] = object_to_str_categorical(raw_data["pgfamstd"])
     out["labor_force_status"] = translate_categories(
         object_to_str_categorical(raw_data["pglfs"]), _LABOR_FORCE_STATUS_EN

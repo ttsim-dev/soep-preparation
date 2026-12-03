@@ -18,10 +18,6 @@ from soep_preparation.utilities.data_manipulator import (
     object_to_str_categorical,
 )
 
-# Up to V41 the pequiv health items `m11105`-`m11111` carry bare 0/1 codes; from V42 on
-# they are labelled "[0] No" / "[1] Yes". Both codings map to the same booleans.
-_NO_YES_TO_BOOL = {0: False, 1: True, "[0] No": False, "[1] Yes": True}
-
 
 def _calculate_dependent_employment_income(
     earnings_from_first_job_y: pd.Series,
@@ -262,37 +258,37 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
     )
     out["med_stroke_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11105"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_hypertension_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11106"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_diabetes_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11107"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_cancer_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11108"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_mental_illness_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11109"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_joint_disease_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11110"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_heart_disease_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11111"],
-        renaming=_NO_YES_TO_BOOL,
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_difficulty_stairs_pequiv"] = object_to_bool_categorical(
