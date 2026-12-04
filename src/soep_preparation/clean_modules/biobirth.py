@@ -24,7 +24,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     wide["p_id"] = apply_smallest_int_dtype(raw_data["pid"])
 
     wide["tmp_number_of_children"] = float_to_int(
-        raw_data["sumkids"], code_negative_values_as_na=True
+        series=raw_data["sumkids"], code_negative_values_as_na=True
     )
     # the personal id of children (kidpnr) only exists for the first 9 children
     wide["tmp_p_id_child_1"] = object_to_int(raw_data["kidpnr01"])

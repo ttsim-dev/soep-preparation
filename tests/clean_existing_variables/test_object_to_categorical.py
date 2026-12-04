@@ -36,6 +36,17 @@ def test_object_to_bool_categorical_assert_remove_missing():
     assert (actual == expected).all()
 
 
+def test_object_to_bool_categorical_renamed_missing_code_is_kept():
+    sr = pd.Series(
+        ["[1] Ja", "[-2] Trifft nicht zu", "[-1] keine Angabe"], dtype=object
+    )
+    actual = object_to_bool_categorical(
+        series=sr, renaming={"[-2] Trifft nicht zu": False, "[1] Ja": True}
+    )
+    assert actual.iloc[:2].tolist() == [True, False]
+    assert pd.isna(actual.iloc[2])
+
+
 def test_object_to_str_categorical_assert_dtype():
     expected_categories = pd.array(
         ["Cat 0", "Cat 10"],

@@ -329,9 +329,7 @@ def object_to_bool_categorical(
         ],
         entries_expected_types=[series.unique(), ("float", "int", "str")],
     )
-    sr_relevant_values_only = replace_missing_codes_with_na(series)
-
-    sr_renamed = sr_relevant_values_only.replace(renaming)
+    sr_renamed = replace_missing_codes_with_na(series.replace(renaming))
     sr_bool = sr_renamed.astype("bool[pyarrow]")
     categories = pd.Series(data=pd.Series(renaming).unique(), dtype="bool[pyarrow]")
 

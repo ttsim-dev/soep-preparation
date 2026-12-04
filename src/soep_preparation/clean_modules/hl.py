@@ -33,24 +33,6 @@ def _grundsicherung_im_alter_received(amount_m: pd.Series) -> pd.Series:
     return (amount_m > 0).astype("bool[pyarrow]")
 
 
-def _hilfe_zum_lebensunterhalt_received(hlc0067_h: pd.Series) -> pd.Series:
-    """Flag receipt of Hilfe zum Lebensunterhalt.
-
-    "[-2] Trifft nicht zu" is the "No" answer, so it counts as non-receipt.
-
-    Args:
-        hlc0067_h: The raw `hlc0067_h` Series.
-
-    Returns:
-        Whether the household currently receives Hilfe zum Lebensunterhalt.
-    """
-    return object_to_bool_categorical(
-        series=hlc0067_h.replace({"[-2] Trifft nicht zu": "Nein"}),
-        renaming={"Nein": False, "[1] Ja": True},
-        ordered=True,
-    )
-
-
 def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     """Create cleaned variables from the hl module.
 
@@ -114,8 +96,10 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
         replace_not_applicable_answer(series=raw_data["hlc0054"], value=0)
     )
 
-    out["hilfe_zum_lebensunterhalt_received_hh"] = _hilfe_zum_lebensunterhalt_received(
-        raw_data["hlc0067_h"]
+    out["hilfe_zum_lebensunterhalt_received_hh"] = object_to_bool_categorical(
+        series=raw_data["hlc0067_h"],
+        renaming={"[-2] Trifft nicht zu": False, "[1] Ja": True},
+        ordered=True,
     )
 
     out["grundsicherung_im_alter_currently_received_m_hh"] = object_to_float(

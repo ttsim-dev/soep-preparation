@@ -226,34 +226,6 @@ _IMMIGRATION_HISTORY_INFO_EN = {
 }
 
 
-def clean_immigration_history(mighist: pd.Series) -> pd.Series:
-    """Translate the immigration history to English.
-
-    Args:
-        mighist: The raw `mighist` Series.
-
-    Returns:
-        The English immigration history.
-    """
-    return translate_categories(
-        object_to_str_categorical(mighist), _IMMIGRATION_HISTORY_EN
-    )
-
-
-def clean_immigration_history_info(mighist_info: pd.Series) -> pd.Series:
-    """Translate the information quality of the immigration history to English.
-
-    Args:
-        mighist_info: The raw `mighist_info` Series.
-
-    Returns:
-        The English information-quality indicator of the immigration history.
-    """
-    return translate_categories(
-        object_to_str_categorical(mighist_info), _IMMIGRATION_HISTORY_INFO_EN
-    )
-
-
 def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     """Create cleaned variables from the ppathl module.
 
@@ -284,9 +256,13 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     out["migration_background"] = object_to_str_categorical(raw_data["migback"])
     # Immigration history following the Microcensus definition
     # (descendants of immigrants need both parents born abroad).
-    out["immigration_history"] = clean_immigration_history(raw_data["mighist"])
-    out["immigration_history_info"] = clean_immigration_history_info(
-        raw_data["mighist_info"]
+    out["immigration_history"] = translate_categories(
+        series=object_to_str_categorical(raw_data["mighist"]),
+        translations=_IMMIGRATION_HISTORY_EN,
+    )
+    out["immigration_history_info"] = translate_categories(
+        series=object_to_str_categorical(raw_data["mighist_info"]),
+        translations=_IMMIGRATION_HISTORY_INFO_EN,
     )
     out["birth_federal_state"] = object_to_str_categorical(raw_data["birthregion"])
 

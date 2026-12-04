@@ -603,10 +603,12 @@ def _first_nationality(nation: pd.Series, nation_iso3n: pd.Series) -> pd.Series:
         The English first nationality as a categorical Series.
     """
     iso3n = translate_categories(
-        object_to_str_categorical(nation_iso3n), _FIRST_NATIONALITY_ISO3N_EN
+        series=object_to_str_categorical(nation_iso3n),
+        translations=_FIRST_NATIONALITY_ISO3N_EN,
     ).astype("string[pyarrow]")
     legacy = translate_categories(
-        object_to_str_categorical(nation), _FIRST_NATIONALITY_EN
+        series=object_to_str_categorical(nation),
+        translations=_FIRST_NATIONALITY_EN,
     ).astype("string[pyarrow]")
     combined = iso3n.combine_first(legacy).astype("string[pyarrow]")
     categories = pd.Series(sorted(combined.dropna().unique()), dtype="string[pyarrow]")

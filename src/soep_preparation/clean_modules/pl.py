@@ -253,8 +253,8 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
     # `ple0097_v1` covers 1999-2003, `ple0097_v2` 2004-2020, 2022 and 2024;
     # there is no information on the type of health insurance in 2021 and 2023.
     out["type_of_health_insurance_since_2004"] = translate_categories(
-        object_to_str_categorical(raw_data["ple0097_v2"]),
-        _HEALTH_INSURANCE_SINCE_2004_EN,
+        series=object_to_str_categorical(raw_data["ple0097_v2"]),
+        translations=_HEALTH_INSURANCE_SINCE_2004_EN,
     )
     out["motor_disability"] = create_dummy(
         series=raw_data["plj0582"],
@@ -321,7 +321,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         ordered=True,
     )
     out["med_asthma_pl"] = object_to_bool_categorical(
-        raw_data["ple0013i01"],
+        series=raw_data["ple0013i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
