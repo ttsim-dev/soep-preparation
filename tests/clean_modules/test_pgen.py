@@ -1,11 +1,14 @@
 """Tests for the pgen cleaning module."""
 
+from collections.abc import Callable
+
 import pandas as pd
 import pytest
 
 from soep_preparation.clean_modules.pgen import (
     _fail_if_expected_categories_absent,
     _self_employed_occupations,
+    clean,
 )
 
 
@@ -33,3 +36,32 @@ def test_self_employed_occupations_match_capitalised_labels() -> None:
         ]
     )
     assert _self_employed_occupations(occupation) == occupation.iloc[:3].tolist()
+
+
+def test_clean_translates_first_nationality(
+    make_raw_data: Callable[..., pd.DataFrame],
+) -> None:
+    """`pgnationiso3n` labels become English country names."""
+    occupations = [
+        "[10] Auszubildende (1984-1999)",
+        "[11] Auszubildende, gewerblich-technisch (ab 2000)",
+        "[12] Auszubildende, kaufmännisch (ab 2000)",
+        "[13] NE: in Ausbildung, inkl. Weiterbildung, Berufsausbildung, Lehre",
+        "[14] Volontär*innen, Praktikant*innen",
+    ]
+    raw_data = make_raw_data(
+        module="pgen",
+        columns={
+            "pgstib": occupations,
+            "pgnationiso3n": [
+                "[276] Deutschland",
+                "[792] Türkei",
+                "[-1] keine Angabe",
+                "[276] Deutschland",
+                "[276] Deutschland",
+            ],
+        },
+    )
+    out = clean(raw_data)
+    assert out["first_nationality"].iloc[:2].tolist() == ["Germany", "Turkey"]
+    assert pd.isna(out["first_nationality"].iloc[2])

@@ -1,11 +1,14 @@
 """Tests for the pl cleaning module."""
 
+from collections.abc import Callable
+
 import pandas as pd
 import pytest
 
 from soep_preparation.clean_modules.pl import (
     _EMPLOYMENT_ENDED_REASON_HARMONIZED_EN,
     _arbeitslosengeld_received_last_month,
+    clean,
 )
 from soep_preparation.utilities.data_manipulator import (
     object_to_str_categorical,
@@ -68,3 +71,23 @@ def test_employment_ended_reason_harmonized_translates_soep_label(
         translations=_EMPLOYMENT_ENDED_REASON_HARMONIZED_EN,
     )
     assert result.iloc[0] == expected
+
+
+def test_clean_translates_health_insurance_since_2004(
+    make_raw_data: Callable[..., pd.DataFrame],
+) -> None:
+    """`ple0097_v2` labels become English."""
+    raw_data = make_raw_data(
+        module="pl",
+        columns={
+            "ple0097_v2": [
+                "[1] In einer gesetzlichen Krankenversicherung",
+                "[2] Ausschließlich privat versichert",
+            ]
+        },
+    )
+    out = clean(raw_data)
+    assert out["type_of_health_insurance_since_2004"].tolist() == [
+        "In statutory health insurance",
+        "Privately insured only",
+    ]
