@@ -14,7 +14,7 @@ from soep_preparation.utilities.data_manipulator import (
     translate_categories,
 )
 
-_HEALTH_INSURANCE_2022_EN = {
+_HEALTH_INSURANCE_SINCE_2004_EN = {
     "Ausschließlich privat versichert": "Privately insured only",
     "In einer gesetzlichen Krankenversicherung": "In statutory health insurance",
 }
@@ -103,7 +103,7 @@ def _arbeitslosengeld_received_last_month(
     )
     received_m3_to_m5 = object_to_bool_categorical(
         series=m3_to_m5_sample,
-        renaming={"[1] Ja": True, 2: False},
+        renaming={"[1] Ja": True, "[2] Nein": False},
         ordered=True,
     )
     return received_all_samples.combine_first(received_m3_to_m5).astype(
@@ -247,12 +247,14 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
     )
 
     # health and medical characteristics
-    out["type_of_health_insurance_1999_to_2020"] = object_to_str_categorical(
+    out["type_of_health_insurance_1999_to_2003"] = object_to_str_categorical(
         raw_data["ple0097_v1"]
     )
-    # there is no information on the type of health insurance in 2021
-    out["type_of_health_insurance_2022"] = translate_categories(
-        object_to_str_categorical(raw_data["ple0097_v2"]), _HEALTH_INSURANCE_2022_EN
+    # `ple0097_v1` covers 1999-2003, `ple0097_v2` 2004-2020, 2022 and 2024;
+    # there is no information on the type of health insurance in 2021 and 2023.
+    out["type_of_health_insurance_since_2004"] = translate_categories(
+        series=object_to_str_categorical(raw_data["ple0097_v2"]),
+        translations=_HEALTH_INSURANCE_SINCE_2004_EN,
     )
     out["motor_disability"] = create_dummy(
         series=raw_data["plj0582"],
@@ -309,65 +311,65 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         ordered=True,
     )
     out["med_sleep_disorder_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0011_v1"],
+        series=raw_data["ple0011i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_diabetes_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0012_v1"],
+        series=raw_data["ple0012i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_asthma_pl"] = object_to_bool_categorical(
-        raw_data["ple0013_v1"],
+        series=raw_data["ple0013i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_heart_disease_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0014_v1"],
+        series=raw_data["ple0014i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_cancer_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0015_v1"],
+        series=raw_data["ple0015i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_stroke_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0016_v1"],
+        series=raw_data["ple0016i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_migraine_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0017_v1"],
+        series=raw_data["ple0017i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_hypertension_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0018_v1"],
+        series=raw_data["ple0018i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_depression_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0019_v1"],
+        series=raw_data["ple0019i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_dementia_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0020_v1"],
+        series=raw_data["ple0020i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
     out["med_joint_disease_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0021_v1"],
+        series=raw_data["ple0021i01"],
         renaming={"[1] genannt": True},
     )
     out["med_back_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0022_v1"],
+        series=raw_data["ple0022i01"],
         renaming={"[1] genannt": True},
     )
     out["med_other_pl"] = object_to_bool_categorical(
-        series=raw_data["ple0023_v1"],
+        series=raw_data["ple0023i01"],
         renaming={"[1] genannt": True},
         ordered=True,
     )
@@ -503,7 +505,6 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
         ordered=True,
     )
     out["confession"] = object_to_str_categorical(raw_data["plh0258_v9"])
-    out["confession_specific"] = object_to_str_categorical(raw_data["plh0258_h"])
     out["norm_child_suffers_under_6"] = object_to_str_categorical(
         series=raw_data["plh0298_v1"],
         renaming={

@@ -1,8 +1,10 @@
 """Tests for the biobirth cleaning module."""
 
+from collections.abc import Callable
+
 import pandas as pd
 
-from soep_preparation.clean_modules.biobirth import drop_unlisted_children
+from soep_preparation.clean_modules.biobirth import clean, drop_unlisted_children
 
 CHILD_VARIABLES = ["tmp_birth_year_child", "tmp_p_id_child"]
 PARENT, CHILDLESS = 10, 20
@@ -47,3 +49,16 @@ def test_drop_unlisted_children_keeps_persons_without_a_household_id() -> None:
     long = _long().assign(hh_id_original=pd.array([1, 1, None, None], dtype="Int64"))
     out = drop_unlisted_children(long, child_variables=CHILD_VARIABLES)
     assert out["p_id"].tolist() == [PARENT, CHILDLESS]
+
+
+def test_clean_marks_negative_number_of_children_missing(
+    make_raw_data: Callable[..., pd.DataFrame],
+) -> None:
+    """A negative `sumkids` code becomes a missing number of children."""
+    raw_data = make_raw_data(
+        module="biobirth",
+        columns={"pid": [1, 2], "cid": [1, 2], "sumkids": [0.0, -1.0]},
+    )
+    out = clean(raw_data)
+    assert out["number_of_children"].iloc[0] == 0
+    assert pd.isna(out["number_of_children"].iloc[1])

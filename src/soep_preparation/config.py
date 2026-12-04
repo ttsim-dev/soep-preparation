@@ -1,7 +1,7 @@
 """Configuration of the soep preparation."""
 
-SOEP_VERSION = "V41"
-SURVEY_YEARS = [*range(1984, 2024 + 1)]
+SOEP_VERSION = "V42"
+SURVEY_YEARS = [*range(1984, 2025 + 1)]
 
 
 import os

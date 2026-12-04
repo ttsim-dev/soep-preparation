@@ -194,13 +194,35 @@ _COUNTRY_OF_BIRTH_EN = {
     "Vereinigte Staaten": "United States",
     "Vereinigtes Königreich": "United Kingdom",
     "Vietnam": "Vietnam",
-    "Weißrussland": "Belarus",
+    "Belarus": "Belarus",
+    "São Tomé und Príncipe": "Sao Tome and Principe",
+    "Westsahara": "Western Sahara",
     "Zentralafrikanische Republik": "Central African Republic",
     "Zypern": "Cyprus",
     "Ägypten": "Egypt",
     "Äquatorialguinea": "Equatorial Guinea",
     "Äthiopien": "Ethiopia",
     "Österreich": "Austria",
+}
+
+
+# German labels of SOEP `mighist` to English. The source label of code 3 contains the
+# typo "eingewandeter" and a trailing space.
+_IMMIGRATION_HISTORY_EN = {
+    "Ohne Einwanderungsgeschichte": "Without immigration history",
+    "Eingewanderte Person": "With immigration history",
+    "Nachkommen eingewandeter Person ": "Descendants of immigrants",
+    "Nachkommen mit einseitiger Einwanderungsgeschichte": (
+        "One-sided immigration history"
+    ),
+}
+
+# German labels of SOEP `mighist_info` to English.
+_IMMIGRATION_HISTORY_INFO_EN = {
+    "Keine (Gross-)Elterninformation": "No (grand-)parental information",
+    "Mind. 1 (Gross-)Elterninformation verfuegbar": (
+        "At least one (grand-)parental information available"
+    ),
 }
 
 
@@ -232,6 +254,16 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
     out["place_of_residence_1989"] = object_to_str_categorical(raw_data["loc1989"])
     out["migration_background"] = object_to_str_categorical(raw_data["migback"])
+    # Immigration history following the Microcensus definition
+    # (descendants of immigrants need both parents born abroad).
+    out["immigration_history"] = translate_categories(
+        series=object_to_str_categorical(raw_data["mighist"]),
+        translations=_IMMIGRATION_HISTORY_EN,
+    )
+    out["immigration_history_info"] = translate_categories(
+        series=object_to_str_categorical(raw_data["mighist_info"]),
+        translations=_IMMIGRATION_HISTORY_INFO_EN,
+    )
     out["birth_federal_state"] = object_to_str_categorical(raw_data["birthregion"])
 
     # individual current information

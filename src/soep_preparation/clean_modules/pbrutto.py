@@ -39,6 +39,8 @@ _INTERVIEW_RESULT_TWO_DIGITS_EN = {
     ),
     "Intv.HH-L.Vj.bl.off.": "Interview HH list previous year stayed open",
     "Intv.HH-L.Vj.geschl.": "Interview HH list previous year closed",
+    "Intv.HH-L.Vj.bearb.": "Interview HH list previous year processed",
+    "Intv.Pers-L.Vj.bear.": "Interview person list previous year processed",
     "Derzeit nicht bereit": "Currently not willing to participate",
     "Keine Zeit-Lust": "No time / not interested",
     "Derzeit nicht durchführbar": "Currently not feasible",
@@ -53,7 +55,10 @@ _INTERVIEW_RESULT_TWO_DIGITS_EN = {
     "Endgültige Verweigerung": "Final refusal",
     "Kein Fragebogen": "No questionnaire",
     "Nicht auswertbar": "Not analysable",
-    "Endgültig .nicht verwertbar": "Permanently not usable",
+    (
+        "Endgültig .nicht verwertbar "
+        "(Interview endg. nicht durchführbar, geistig nicht i.d.L.)"
+    ): ("Permanently not usable (interview permanently impossible, mentally unable)"),
     "Sonstige unklare Fälle": "Other unclear cases",
     "Sonstige": "Other",
     "HHwechsel": "Household change",
@@ -106,6 +111,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
             "[34] Pflegevater,-mutter": "Parent",
             "[35] Schwiegervater,-mutter,(Ehe-/LPartner v.Eltern)": "Parent",
             "[36] Grossvater,-mutter": "Other relative",
+            "[37] Urgrossmutter, -vater": "Other relative",
             "[40] Geschwister, Schwager/Schwaegerin [bis 2011]": "Other relative",
             "[41] Leibliche/r Bruder,Schwester": "Other relative",
             "[42] Halbbruder,-schwester": "Other relative",
@@ -121,7 +127,6 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
             "[64] Andere Verwandte": "Other relative",
             "[70] Nicht verwandte/verschwaegerte Person [bis 2011]": "Other",
             "[71] Sonstige": "Other",
-            "[71] keine Angabe": "Other",
             "[99] Stellung zu HV unbekannt": "Other",
         },
     )

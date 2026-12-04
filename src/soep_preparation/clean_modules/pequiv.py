@@ -258,37 +258,37 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:  # noqa: PLR0915
     )
     out["med_stroke_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11105"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_hypertension_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11106"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_diabetes_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11107"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_cancer_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11108"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_mental_illness_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11109"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_joint_disease_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11110"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_heart_disease_pequiv"] = object_to_bool_categorical(
         series=raw_data["m11111"],
-        renaming={0: False, 1: True},
+        renaming={"[0] No": False, "[1] Yes": True},
         ordered=True,
     )
     out["med_difficulty_stairs_pequiv"] = object_to_bool_categorical(

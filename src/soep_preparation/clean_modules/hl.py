@@ -98,7 +98,7 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
 
     out["hilfe_zum_lebensunterhalt_received_hh"] = object_to_bool_categorical(
         series=raw_data["hlc0067_h"],
-        renaming={"[2] Nein": False, "[1] Ja": True},
+        renaming={"[-2] Trifft nicht zu": False, "[1] Ja": True},
         ordered=True,
     )
 
