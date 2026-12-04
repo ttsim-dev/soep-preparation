@@ -102,169 +102,8 @@ _REASON_EMPLOYMENT_ENDED_EN = {
     ),
 }
 
-# German nationality labels (SOEP `pgnation`) to English. Mostly countries (older SOEP
-# transliterations, e.g. Tuerkei); a few are regions/groups kept as their English term.
-_FIRST_NATIONALITY_EN = {
-    "Aegypten": "Egypt",
-    "Afghanistan": "Afghanistan",
-    "Afrika": "Africa",
-    "Albanien": "Albania",
-    "Algerien": "Algeria",
-    "Angola": "Angola",
-    "Argentinien": "Argentina",
-    "Armenien": "Armenia",
-    "Aserbaidschan": "Azerbaijan",
-    "Australien": "Australia",
-    "Bahamas": "Bahamas",
-    "Bangladesch": "Bangladesh",
-    "Belgien": "Belgium",
-    "Benelux": "Benelux",
-    "Benin": "Benin",
-    "Bolivien": "Bolivia",
-    "Bosnien/Herzegowina": "Bosnia/Herzegovina",
-    "Botswana": "Botswana",
-    "Brasilien": "Brazil",
-    "Bulgarien": "Bulgaria",
-    "Burkina Faso": "Burkina Faso",
-    "Cap Verde": "Cape Verde",
-    "Chile": "Chile",
-    "China": "China",
-    "Costa Rica": "Costa Rica",
-    "Deutschland": "Germany",
-    "Dominikanische Republik": "Dominican Republic",
-    "Dänemark": "Denmark",
-    "Ecuador": "Ecuador",
-    "El Salvador": "El Salvador",
-    "Elfenbeinkueste": "Cote d'Ivoire",
-    "Eritrea": "Eritrea",
-    "Estland": "Estonia",
-    "Ethnische Minderheiten (z.B. Jesiden, Roma)": (
-        "Ethnic minorities (e.g. Yazidis, Roma)"
-    ),
-    "Finnland": "Finland",
-    "Frankreich": "France",
-    "Gambia": "Gambia",
-    "Georgien": "Georgia",
-    "Ghana": "Ghana",
-    "Griechenland": "Greece",
-    "Grobritannien": "Great Britain",
-    "Guinea": "Guinea",
-    "Holland": "Netherlands",
-    "Honduras": "Honduras",
-    "Indien": "India",
-    "Indonesien": "Indonesia",
-    "Inguschetien": "Ingushetia",
-    "Irak": "Iraq",
-    "Iran": "Iran",
-    "Irland": "Ireland",
-    "Israel": "Israel",
-    "Italien": "Italy",
-    "Jamaika": "Jamaica",
-    "Japan": "Japan",
-    "Jemen": "Yemen",
-    "Jordanien": "Jordan",
-    "Jugoslawien/MontenegroSerbien": "Yugoslavia/Montenegro-Serbia",
-    "Kabardino-Balkarien": "Kabardino-Balkaria",
-    "Kambodscha": "Cambodia",
-    "Kamerun": "Cameroon",
-    "Kanada": "Canada",
-    "Kasachstan": "Kazakhstan",
-    "Kaukasus": "Caucasus",
-    "Kenia": "Kenya",
-    "Kirgistan": "Kyrgyzstan",
-    "Kolumbien": "Colombia",
-    "Kongo": "Congo",
-    "Korea": "Korea",
-    "Kosovo": "Kosovo",
-    "Kosovo-Albaner": "Kosovo Albanians",
-    "Kroatien": "Croatia",
-    "Kuba": "Cuba",
-    "Kurdistan": "Kurdistan",
-    "Lettland": "Latvia",
-    "Libanon": "Lebanon",
-    "Libyen": "Libya",
-    "Litauen": "Lithuania",
-    "Luxemburg": "Luxembourg",
-    "Madagaskar": "Madagascar",
-    "Makedonien": "Macedonia",
-    "Malaysia": "Malaysia",
-    "Mali": "Mali",
-    "Marokko": "Morocco",
-    "Mauritius": "Mauritius",
-    "Mexiko": "Mexico",
-    "Mocambique": "Mozambique",
-    "Moldawien": "Moldova",
-    "Mongolei": "Mongolia",
-    "Montenegro": "Montenegro",
-    "Myanmar": "Myanmar",
-    "Namibia": "Namibia",
-    "Nepal": "Nepal",
-    "Neuseeland": "New Zealand",
-    "Nicaragua": "Nicaragua",
-    "Niger": "Niger",
-    "Nigeria": "Nigeria",
-    "Norwegen": "Norway",
-    "Oesterreich": "Austria",
-    "Pakistan": "Pakistan",
-    "Palstina": "Palestine",
-    "Paraquay": "Paraguay",
-    "Peru": "Peru",
-    "Philippinen": "Philippines",
-    "Polen": "Poland",
-    "Portugal": "Portugal",
-    "Ruanda": "Rwanda",
-    "Rumänien": "Romania",
-    "Russland": "Russia",
-    "Sambia": "Zambia",
-    "Samoa": "Samoa",
-    "Saudi Arabien": "Saudi Arabia",
-    "Schweden": "Sweden",
-    "Schweiz": "Switzerland",
-    "Senegal": "Senegal",
-    "Serbien": "Serbia",
-    "Seychellen": "Seychelles",
-    "Sierra Leone": "Sierra Leone",
-    "Simbabwe": "Zimbabwe",
-    "Singapur": "Singapore",
-    "Slowakei": "Slovakia",
-    "Slowenien": "Slovenia",
-    "Somalia": "Somalia",
-    "Spanien": "Spain",
-    "Sri Lanka": "Sri Lanka",
-    "St. Lucia": "St. Lucia",
-    "Staatenlos": "Stateless",
-    "Sudan": "Sudan",
-    "Suedafrika": "South Africa",
-    "Syrien": "Syria",
-    "Tadschikistan": "Tajikistan",
-    "Taiwan": "Taiwan",
-    "Tansania": "Tanzania",
-    "Thailand": "Thailand",
-    "Togo": "Togo",
-    "Tschad": "Chad",
-    "Tschechien": "Czechia",
-    "Tschetschenien": "Chechnya",
-    "Tuerkei": "Turkey",
-    "Tunesien": "Tunisia",
-    "Turkmenistan": "Turkmenistan",
-    "USA": "United States",
-    "Uganda": "Uganda",
-    "Ukraine": "Ukraine",
-    "Ungarn": "Hungary",
-    "Uruguay": "Uruguay",
-    "Usbekistan": "Uzbekistan",
-    "Venezuela": "Venezuela",
-    "Vietnam": "Vietnam",
-    "Belarus": "Belarus",
-    "Äthiopien": "Ethiopia",
-}
-
-
 # German labels of the ISO-3166 numeric nationality (SOEP `pgnationiso3n`, after
-# stripping the `[code]` prefix) to English. SOEP provides `pgnation` only up to
-# 2020; from 2021 on the nationality is published in this coding only. English labels
-# follow the SOEP codebook, aligned with `_FIRST_NATIONALITY_EN` where both name the
-# same country.
+# stripping the `[code]` prefix) to English.
 _FIRST_NATIONALITY_ISO3N_EN = {
     "Afghanistan": "Afghanistan",
     "Albanien": "Albania",
@@ -586,35 +425,6 @@ def _fail_if_expected_categories_absent(
         raise ValueError(msg)
 
 
-def _first_nationality(nation: pd.Series, nation_iso3n: pd.Series) -> pd.Series:
-    """Combine the ISO-3N nationality with the legacy SOEP nationality coding.
-
-    SOEP provides `pgnation` (SOEP country list) only up to 2020; from 2021 on the
-    nationality is available only as `pgnationiso3n`. The ISO-3N value is used where
-    present and the legacy value fills the remaining gaps. The legacy coding has
-    multiple categories for ['Kurdistan', 'Malaysia', 'Montenegro'], which the
-    translation reduces into one category each.
-
-    Args:
-        nation: The raw `pgnation` Series.
-        nation_iso3n: The raw `pgnationiso3n` Series.
-
-    Returns:
-        The English first nationality as a categorical Series.
-    """
-    iso3n = translate_categories(
-        series=object_to_str_categorical(nation_iso3n),
-        translations=_FIRST_NATIONALITY_ISO3N_EN,
-    ).astype("string[pyarrow]")
-    legacy = translate_categories(
-        series=object_to_str_categorical(nation),
-        translations=_FIRST_NATIONALITY_EN,
-    ).astype("string[pyarrow]")
-    combined = iso3n.combine_first(legacy).astype("string[pyarrow]")
-    categories = pd.Series(sorted(combined.dropna().unique()), dtype="string[pyarrow]")
-    return combined.astype(pd.CategoricalDtype(categories=categories, ordered=False))
-
-
 def _in_education(
     employment: pd.Series,
     occupation: pd.Series,
@@ -726,8 +536,9 @@ def clean(raw_data: pd.DataFrame) -> pd.DataFrame:
     )
 
     # individual current status
-    out["first_nationality"] = _first_nationality(
-        nation=raw_data["pgnation"], nation_iso3n=raw_data["pgnationiso3n"]
+    out["first_nationality"] = translate_categories(
+        series=object_to_str_categorical(raw_data["pgnationiso3n"]),
+        translations=_FIRST_NATIONALITY_ISO3N_EN,
     )
     out["german"] = create_dummy(
         series=out["first_nationality"], value_for_comparison="Germany"
