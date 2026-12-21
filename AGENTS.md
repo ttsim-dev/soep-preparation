@@ -1,6 +1,24 @@
-@.ai-instructions/profiles/tier-b-research.md
+@.ai-instructions/AGENTS.md
 
 # soep-preparation
+
+## Shared standards
+
+Project tier: B (research).
+
+These files bind as much as this one. Read every matching row before your first edit,
+test or review in that area, unless its text is already in your context: Claude Code
+loads the `@` file above by itself, Codex does not. Name the files you read in your
+final report and in any handoff.
+
+| Before you work on                                | Read in full                                    |
+| ------------------------------------------------- | ----------------------------------------------- |
+| Anything in this repository                       | `.ai-instructions/AGENTS.md`                    |
+| Equations, probability laws, numerical tolerances | `.ai-instructions/modules/math.md`              |
+| pandas code                                       | `.ai-instructions/modules/pandas.md`            |
+| `task_*.py` files, pytask configuration           | `.ai-instructions/modules/pytask.md`            |
+| Moving files between top-level folders            | `.ai-instructions/modules/project-structure.md` |
+| Figures                                           | `.ai-instructions/modules/plotting.md`          |
 
 ## Overview
 
@@ -26,7 +44,6 @@ pixi run pytask
 # Run tests
 pixi run -e py314 tests
 pixi run -e py314 tests-with-cov   # with coverage
-pixi run -e py314 tests -n 7       # parallel with xdist
 
 # Run a single test file
 pixi run -e py314 tests tests/clean_existing_variables/test_create_dummy.py
@@ -50,7 +67,7 @@ order:
 
 1. `prek run --all-files` (quality checks: ty type checking, linting, formatting, yaml,
    etc.)
-1. `pixi run -e py314 tests -n 7` (full test suite)
+1. `pixi run -e py314 tests` (full test suite; one suite at a time)
 
 ## Architecture
 
