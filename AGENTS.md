@@ -44,7 +44,6 @@ pixi run pytask
 # Run tests
 pixi run -e py314 tests
 pixi run -e py314 tests-with-cov   # with coverage
-pixi run -e py314 tests -n 7       # parallel with xdist
 
 # Run a single test file
 pixi run -e py314 tests tests/clean_existing_variables/test_create_dummy.py
@@ -68,7 +67,7 @@ order:
 
 1. `prek run --all-files` (quality checks: ty type checking, linting, formatting, yaml,
    etc.)
-1. `pixi run -e py314 tests -n 7` (full test suite)
+1. `pixi run -e py314 tests` (full test suite; one suite at a time)
 
 ## Architecture
 
